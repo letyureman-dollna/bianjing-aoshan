@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>汴京鳌山 · 3D Component Viewer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./viewer.css">
+</head>
+<body>
+<header>
+  <div class="topNav">
+    <a id="backHome" href="../">← 返回主页</a>
+    <h1 id="brandTitle">汴京鳌山 <span>三维构件查看器</span></h1>
+  </div>
+  <nav aria-label="Select 3D Model">
+    <button id="btnHoistLite" aria-pressed="true">提水机关 (2MB)</button>
+    <button id="btnHoist" aria-pressed="false">提水机关·精细 (10.5MB)</button>
+    <button id="btnWhite" aria-pressed="false">灯山白模 (15.1MB)</button>
+  </nav>
+  <div class="topNav">
+    <button id="langBtn" type="button">EN</button>
+    <button id="download" disabled>下载 GLB</button>
+  </div>
+</header>
+<main>
+  <section id="space" aria-label="3D Viewport">
+    <canvas tabindex="0" aria-label="Interactive 3D model viewport"></canvas>
+    <div id="loadingBar">正在载入...</div>
+    <div id="tag"></div>
+    <button id="reset">复位视角</button>
+    <div id="playback" hidden>
+      <button id="play">暂停</button>
+      <input aria-label="Animation timeline" type="range" id="time" step="0.001" min="0" max="16" value="5.4">
+      <output id="readout" for="time">5.40 s</output>
+    </div>
+    <div id="problem" role="alert" hidden></div>
+  </section>
+  <aside>
+    <div class="partsTop"><h2 id="label">提水机关</h2><p id="counts"></p></div>
+    <nav id="parts" aria-label="Component isolation"></nav>
+    <article aria-live="polite">
+      <h3 id="title"></h3>
+      <p id="explain"></p>
+      <blockquote id="quote"></blockquote>
+      <a id="source" target="_blank" rel="noopener noreferrer"></a>
+      <p id="limits"></p>
+    </article>
+  </aside>
+</main>
+<footer>
+  <span id="statistics"></span>
+  <span id="hintFoot">拖动旋转 · 滚轮缩放 · 按 Home 复位</span>
+</footer>
+<script src="./viewer.js"></script>
+</body>
+</html>
