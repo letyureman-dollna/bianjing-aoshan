@@ -1,0 +1,26 @@
+{
+  "scene": "汴京鳌山",
+  "checkedAgainstFull": true,
+  "files": {
+    "Aoshan-Hoist.glb": {
+      "sha256": "f948c7af342890ec17adf8bed26fe37c899d258630e6e50dbee92a0185d3e1a2",
+      "objects": 28,
+      "groups": 2,
+      "triangles": 339894,
+      "frames": 385,
+      "minH": 1.1390000581741333,
+      "maxH": 23.735774990993402,
+      "tilt": 1.7710000553860703,
+      "seconds": 16,
+      "translationError": 0.000002174645521256391,
+      "angleError": 0.00000264989407074136,
+      "scaleError": 0.0000023101472272912815
+    },
+    "Aoshan-White.glb": {
+      "sha256": "8cb8ed352c5b1b1be32151a85f0b5a02b8fd48dd4e47b93583777a36286cac8f",
+      "objects": 824,
+      "groups": 9,
+      "triangles": 450086
+    }
+  }
+}

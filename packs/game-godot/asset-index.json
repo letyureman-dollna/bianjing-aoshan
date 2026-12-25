@@ -1,0 +1,182 @@
+{
+  "version": "0.2-evaluation",
+  "units": "metres",
+  "up": "+Y",
+  "rights": "Local evaluation only. Distribution terms pending.",
+  "path": "aoshan/",
+  "cueTimes": {
+    "pour_started": 6.186,
+    "water_arrived": 7.317,
+    "cycle_finished": 16
+  },
+  "assets": [
+    {
+      "drawnTriangles": 54527,
+      "file": "Aoshan-Hoist-Lite.glb",
+      "group": "hoist",
+      "bytes": 2051512,
+      "sha256": "67614e591ab9743ac5a9cedf450f6c062575845a0eeb2cdd37b4d83e130e4b4e",
+      "meshes": 28,
+      "triangles": 45559,
+      "materials": [
+        "oldgold",
+        "chased",
+        "agedIron",
+        "polishedRope",
+        "twine",
+        "cedar",
+        "bamboo",
+        "cedarCut",
+        "beam",
+        "darkBrass",
+        "gold",
+        "gilt",
+        "vermilion",
+        "brassShadow",
+        "lacquer",
+        "water",
+        "silk",
+        "carmine",
+        "copper",
+        "stone",
+        "Braid",
+        "paperRed"
+      ],
+      "min": [
+        -4.17019,
+        0.00015,
+        -2.45426
+      ],
+      "max": [
+        4.17019,
+        26.69349,
+        5.85066
+      ],
+      "sizeXYZ": [
+        8.34037,
+        26.69334,
+        8.30492
+      ]
+    },
+    {
+      "drawnTriangles": 545,
+      "file": "Lantern_A.glb",
+      "group": "hanging",
+      "bytes": 28672,
+      "sha256": "411018e03c890326dadb5c9a37b8688324602194844ea1f283e92b7d866e156b",
+      "meshes": 1,
+      "triangles": 545,
+      "materials": [
+        "Fittings",
+        "Silk"
+      ],
+      "min": [
+        -0.98925,
+        -3.39103,
+        -0.98268
+      ],
+      "max": [
+        0.98925,
+        0,
+        0.98268
+      ],
+      "sizeXYZ": [
+        1.97851,
+        3.39103,
+        1.96536
+      ],
+      "source": "Lantern_0_0_1",
+      "origin": "top"
+    },
+    {
+      "drawnTriangles": 524,
+      "file": "Lantern_B.glb",
+      "group": "hanging",
+      "bytes": 31420,
+      "sha256": "e923439647b65c2791fdff13769e51679d2981457276f52f5a9db12a66f93fd3",
+      "meshes": 1,
+      "triangles": 524,
+      "materials": [
+        "Fittings",
+        "Silk"
+      ],
+      "min": [
+        -0.97202,
+        -3.87103,
+        -0.8539
+      ],
+      "max": [
+        0.97247,
+        0,
+        0.84817
+      ],
+      "sizeXYZ": [
+        1.94449,
+        3.87103,
+        1.70208
+      ],
+      "source": "Lantern_1_0_1",
+      "origin": "top"
+    },
+    {
+      "drawnTriangles": 647,
+      "file": "Lantern_C.glb",
+      "group": "hanging",
+      "bytes": 38248,
+      "sha256": "ad333d6ec976efb9df56260c52abf373ae08929a95a3b8684f3045738ccc1745",
+      "meshes": 1,
+      "triangles": 647,
+      "materials": [
+        "Fittings",
+        "Silk"
+      ],
+      "min": [
+        -0.96012,
+        -3.39103,
+        -0.95583
+      ],
+      "max": [
+        0.95567,
+        0,
+        0.95546
+      ],
+      "sizeXYZ": [
+        1.91579,
+        3.39103,
+        1.91129
+      ],
+      "source": "Lantern_2_0_1",
+      "origin": "top"
+    },
+    {
+      "drawnTriangles": 588,
+      "file": "Lantern_Stand.glb",
+      "group": "floor",
+      "bytes": 30660,
+      "sha256": "d94adac37769cd270c005716e6c09f2762cdecb1fc4c820f225414a561188336",
+      "meshes": 1,
+      "triangles": 588,
+      "materials": [
+        "Fittings",
+        "Silk"
+      ],
+      "min": [
+        -0.96012,
+        0,
+        -0.95582
+      ],
+      "max": [
+        0.9506,
+        2.706,
+        0.95549
+      ],
+      "sizeXYZ": [
+        1.91072,
+        2.706,
+        1.9113
+      ],
+      "source": "Seat_2_0_1",
+      "origin": "base"
+    }
+  ]
+}

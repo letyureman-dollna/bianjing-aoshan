@@ -1,0 +1,249 @@
+{
+  "sha256": "536c5a33ad92655df895a847a17edec281f4d9fa95df86283c724f10e050832c",
+  "frames": 148,
+  "actions": 154,
+  "cases": {
+    "intro": {
+      "query": "introTest&w=1280&h=720",
+      "actions": 13,
+      "frames": 6,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 22.33,
+      "meanRange": [
+        24.41,
+        55.59
+      ],
+      "street": null
+    },
+    "intro-narrow": {
+      "query": "introTest&w=390&h=844",
+      "actions": 13,
+      "frames": 6,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 18.74,
+      "meanRange": [
+        17.39,
+        72.17
+      ],
+      "street": null
+    },
+    "eaves": {
+      "query": "scene=song&view=0&detail=sg-brooch&craftTest=all&w=1280&h=720",
+      "actions": 3,
+      "frames": 18,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 40.63,
+      "meanRange": [
+        47.35,
+        93.51
+      ],
+      "street": null
+    },
+    "eaves-portrait": {
+      "query": "scene=song&view=0&detail=sg-spool&craftTest=all&w=430&h=886",
+      "actions": 3,
+      "frames": 18,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 36.96,
+      "meanRange": [
+        45.34,
+        103.05
+      ],
+      "street": null
+    },
+    "closeups": {
+      "query": "scene=song&view=3&detail=dragon-west&closeups&w=1280&h=720",
+      "actions": 24,
+      "frames": 35,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 29.97,
+      "meanRange": [
+        54.07,
+        107.6
+      ],
+      "street": null
+    },
+    "dragons-portrait": {
+      "query": "scene=song&view=3&detail=dragon-pair&dragons&closeups&w=430&h=886",
+      "actions": 5,
+      "frames": 8,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 35.82,
+      "meanRange": [
+        44.8,
+        99.61
+      ],
+      "street": null
+    },
+    "walk": {
+      "query": "scene=song&walk=1&walking&walkTest&w=1280&h=720",
+      "actions": 17,
+      "frames": 6,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 32.96,
+      "meanRange": [
+        30.23,
+        61.98
+      ],
+      "street": {
+        "moving": true,
+        "routes": 30,
+        "steps": 8841,
+        "clearance": 0.7603867703461473,
+        "longest": 82.2496707655349,
+        "meters": 1039.4874494498372
+      }
+    },
+    "reduced": {
+      "query": "scene=song&walk=3&walkTest&w=430&h=886",
+      "actions": 16,
+      "frames": 6,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 30.03,
+      "meanRange": [
+        31.36,
+        61.88
+      ],
+      "street": {
+        "moving": false,
+        "routes": 0,
+        "steps": 0,
+        "clearance": 1,
+        "longest": 0,
+        "meters": 0
+      }
+    },
+    "stage": {
+      "query": "scene=song&all&controls&w=960&h=540",
+      "actions": 19,
+      "frames": 14,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 21.68,
+      "meanRange": [
+        24.15,
+        62.87
+      ],
+      "street": null
+    },
+    "portrait": {
+      "query": "scene=song&all&w=430&h=886",
+      "actions": 0,
+      "frames": 10,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 19.26,
+      "meanRange": [
+        18.14,
+        73.07
+      ],
+      "street": null
+    },
+    "shutter-water": {
+      "query": "scene=song&view=1&photograph&w=1280&h=720",
+      "actions": 7,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 47.99,
+      "meanRange": [
+        55.98,
+        55.98
+      ],
+      "street": null
+    },
+    "shutter-letter": {
+      "query": "scene=song&view=0&detail=sg-inscription&photograph&quick&w=808&h=1260",
+      "actions": 7,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 56.74,
+      "meanRange": [
+        57.01,
+        57.01
+      ],
+      "street": null
+    },
+    "shutter-street": {
+      "query": "scene=song&walk=3&photograph&w=1184&h=832",
+      "actions": 7,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 49.92,
+      "meanRange": [
+        52.85,
+        52.85
+      ],
+      "street": null
+    },
+    "guide": {
+      "query": "scene=song&tour=all&w=704&h=396",
+      "actions": 5,
+      "frames": 13,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 22.97,
+      "meanRange": [
+        25.9,
+        81.36
+      ],
+      "street": null
+    },
+    "via-01": {
+      "query": "scene=song&pair=water&side=1&frame=181&w=768&h=432",
+      "actions": 3,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 41.53,
+      "meanRange": [
+        51.48,
+        51.48
+      ],
+      "street": null
+    },
+    "via-02": {
+      "query": "scene=song&pair=tip&side=0&frame=150&w=768&h=432",
+      "actions": 3,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 44.2,
+      "meanRange": [
+        58.64,
+        58.64
+      ],
+      "street": null
+    },
+    "via-03": {
+      "query": "scene=song&pair=water&side=1&frame=82&w=768&h=432",
+      "actions": 3,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 42.09,
+      "meanRange": [
+        34.67,
+        34.67
+      ],
+      "street": null
+    },
+    "via-04": {
+      "query": "scene=song&pair=water&side=0&frame=244&w=768&h=432",
+      "actions": 3,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 46.22,
+      "meanRange": [
+        54.21,
+        54.21
+      ],
+      "street": null
+    },
+    "via-05": {
+      "query": "scene=song&pair=tip&side=1&frame=150&w=768&h=432",
+      "actions": 3,
+      "frames": 1,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+      "minDev": 41.16,
+      "meanRange": [
+        52.94,
+        52.94
+      ],
+      "street": null
+    }
+  }
+}

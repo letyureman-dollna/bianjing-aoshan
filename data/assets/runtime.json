@@ -1,0 +1,165 @@
+{
+  "scene": "汴京鳌山",
+  "files": {
+    "public/models/city.glb": {
+      "bytes": 38809472,
+      "sha256": "689f80689a791e8eae4ffca574ec8230093427d881db38fa6e0a57f61bd7f12a"
+    },
+    "public/models/city.irr": {
+      "bytes": 1916928,
+      "sha256": "2f5d8cb446d2a4c71b565fd26723d87f826e39932b04f474a1462727877067b3"
+    },
+    "public/models/city.json": {
+      "bytes": 2338610,
+      "sha256": "1d34907465d203993a14fce7308d355fb2b6e45738d5db27e238c021fe3c2018"
+    },
+    "public/models/kit.glb": {
+      "bytes": 16255120,
+      "sha256": "715b101c6114b92dfc386e4f6d054ebc9ea10bd2655b4319c4a875e735d298d2"
+    },
+    "public/models/kit.json": {
+      "bytes": 46,
+      "sha256": "0d8042d06dda3706a20928ff368aa3e5e67a0549dd470ed105fa372777df8b1e"
+    },
+    "public/models/palette.json": {
+      "bytes": 7887,
+      "sha256": "44384de48c6fd55a7c98dedb3ff7ef7d5268ab1836e6ce7c858a20c3044f55fb"
+    },
+    "public/models/song.glb": {
+      "bytes": 126206192,
+      "sha256": "8428976646a47d3558adbeecccdea79f0957ca93069c8d66453354702807b769"
+    },
+    "public/models/song.irr": {
+      "bytes": 1916928,
+      "sha256": "0a439d0a0c8892f8b55fcf5c264419394ac56823767123506808087fd759bbb2"
+    },
+    "public/models/song.json": {
+      "bytes": 1629037,
+      "sha256": "7308d861d611a4a5a53e77374e1fb911afe00243abdd133863a741a88767dd7e"
+    },
+    "public/textures/blossom.webp": {
+      "bytes": 733748,
+      "sha256": "4c0884b3ee2a7779b59227bdbf9f1e39d3472f377e4d9bcb4e8f8ed8cd7b4bc8"
+    },
+    "public/textures/dragon-ground.webp": {
+      "bytes": 1973722,
+      "sha256": "d012dfadc444cbe9dca43c7e9418dc0fcd2e95d763fdc0942456099bbf0fb543"
+    },
+    "public/textures/dragon-normal.webp": {
+      "bytes": 1175578,
+      "sha256": "cbc2805583bc30a8c0636eedcd0bdd22cdb72a9a796700880c09eb3e6f191f48"
+    },
+    "public/textures/dragon.webp": {
+      "bytes": 3531590,
+      "sha256": "2af3f0507668ad630d9b971a3eb58deb46e7bb2e10a947c3b51efeb8d1f6e64c"
+    },
+    "public/textures/fired.webp": {
+      "bytes": 1836742,
+      "sha256": "851eec72d44118499a3eaab612ad0dcbccca7aade2cb51d3cc5a02503f83157e"
+    },
+    "public/textures/gesso.webp": {
+      "bytes": 81362,
+      "sha256": "798fbffd138eef4f7d0908c975de4214cac1e58f665db823c374aa2eea4a641c"
+    },
+    "public/textures/kasaya-normal.webp": {
+      "bytes": 2772268,
+      "sha256": "3b9830f5e21715f34eb577cbfef01e3f4de2d1c8b0ea0679f865bc4c7d67ac31"
+    },
+    "public/textures/kasaya.webp": {
+      "bytes": 2864034,
+      "sha256": "a632e522c375adfbf7eb473e38395409fc9a0eae7cea779713fd395fa20a3f2c"
+    },
+    "public/textures/loom.webp": {
+      "bytes": 2405186,
+      "sha256": "e7180546a569eb16c5030d2cf0fded34056752dc1a7bfabd500f18ecb0f4e13f"
+    },
+    "public/textures/moon.jpg": {
+      "bytes": 457942,
+      "sha256": "f7130a1822681fa7512d7dcfd40db8c10b9ba4f06777910348698260ed7a2170"
+    },
+    "public/textures/mountain-color.webp": {
+      "bytes": 415402,
+      "sha256": "d2983fe08e9351e987765ce52385788112e755ce37c45e4744401bdb48412af7"
+    },
+    "public/textures/mountain-normal.webp": {
+      "bytes": 429080,
+      "sha256": "8d213c5a1b3f934f903e63e8db4f8e22ee475542d23765fffddccd42ac10213d"
+    },
+    "public/textures/mountain-rough.webp": {
+      "bytes": 177178,
+      "sha256": "1e60d7106e96413ab78bdc97b069878190101408ad7f00262eaaa1e82fc0d47b"
+    },
+    "public/textures/patina-color.webp": {
+      "bytes": 207700,
+      "sha256": "bbc80ce01d4584682267ddab5b7e423c6cf565f5e2f893e86dc6e5a971830ca3"
+    },
+    "public/textures/patina-normal.webp": {
+      "bytes": 80906,
+      "sha256": "fa1ab7eb06e4b4a8acddd00413a4a0fadc335baa2e316aacd4d14e8ebfdf1c2d"
+    },
+    "public/textures/patina-rough.webp": {
+      "bytes": 56408,
+      "sha256": "bef6248d81b775972692a5c2c26becfde1105505ee4b1c66a0f644c2984650cd"
+    },
+    "public/textures/paving-color.webp": {
+      "bytes": 346326,
+      "sha256": "91e0cdb53607a4cd8c9b729c04658ec7b95560968f6c83d9a431c73400dd7313"
+    },
+    "public/textures/paving-normal.webp": {
+      "bytes": 609826,
+      "sha256": "5955d128e1499d8381c070dd0b7baee784337844f2df7a458b35c04246794c5b"
+    },
+    "public/textures/paving-rough.webp": {
+      "bytes": 134188,
+      "sha256": "7e9d325dc7093d9477c46f858d0b0ffd7438a7443aa61b035a53fa4a207f0702"
+    },
+    "public/textures/roughwood-color.webp": {
+      "bytes": 294112,
+      "sha256": "8fb7375a53487923036eaeafaf22b65b2dd613eba652f98427c76af4a515c255"
+    },
+    "public/textures/roughwood-normal.webp": {
+      "bytes": 279302,
+      "sha256": "17902fdbc65523b93ebc0d39848213715991eb09ab7f1ea31cda30a4a9126ff2"
+    },
+    "public/textures/roughwood-rough.webp": {
+      "bytes": 58302,
+      "sha256": "55b4c006eebb8926c62ba9954d63c32a1213dd0e1160bf0474d4651811db6654"
+    },
+    "public/textures/satin-color.webp": {
+      "bytes": 27828,
+      "sha256": "bb6081f07c5e889a1e0d490b79da4a568ef86b52b463e792aaacd3b07908380f"
+    },
+    "public/textures/satin-normal.webp": {
+      "bytes": 57442,
+      "sha256": "00a46e490b86aee9207f5267c601908688219b11b56387c52c76d6b2f8d409d1"
+    },
+    "public/textures/satin-rough.webp": {
+      "bytes": 287388,
+      "sha256": "7b2261120c40da6dbfd4ec140d339e83880aeb864cac510bb082722da39ef09c"
+    },
+    "public/textures/silk.webp": {
+      "bytes": 964972,
+      "sha256": "cb471725a6cef5ecf27df50381c98899ea14fded25a7c5ce67c478e9a0d10629"
+    },
+    "public/textures/sky.hdr": {
+      "bytes": 3858804,
+      "sha256": "d28f81e36723852cb5dc15c82611e5be094c2a9bcbf0b279f265647b1cc11e17"
+    },
+    "public/textures/timber-color.webp": {
+      "bytes": 91872,
+      "sha256": "9c97349709e4127019d34d3e4fc7ded9714c074327bece5d81bce3f6e0975a5e"
+    },
+    "public/textures/timber-normal.webp": {
+      "bytes": 1944,
+      "sha256": "c14e78aed2161af35789eec0b89001eac8f2f5ff86ed07aefce4cf8b811e9628"
+    },
+    "public/textures/timber-rough.webp": {
+      "bytes": 127596,
+      "sha256": "9ec68ae54b9ab972494e9170b1a3c9c7fbfee611c782cbe8efcd3112e2f0d4e7"
+    },
+    "public/textures/weaves.webp": {
+      "bytes": 917122,
+      "sha256": "39ec5bd20a349291adac30f22583f5af9e01f07bdb5b1ef7ce4b261138cdb8d9"
+    }
+  }
+}

@@ -1,0 +1,121 @@
+*{box-sizing:border-box}
+:root{--paper:#f9f5eb;--ink:#282722;--muted:#715e49;--red:#9a391c;--sea:#185d5e;--line:#dacebb;--deep:#0b1724;--gold:#eec687;--ivory:#fff1d6;--width:1056px;--column:730px;color-scheme:light}
+body.dark{--paper:#121d29;--ink:#ece5da;--muted:#bcab97;--red:#efb56d;--sea:#97cfcc;--line:#374452;color-scheme:dark}
+html{scroll-padding-top:68px}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.94 Song,"Songti SC",serif;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+button,input,a,summary{font:inherit;color:inherit}
+a{text-decoration:none}
+button{appearance:none;border:0;background:none;padding:0;cursor:pointer}
+a:hover,button:hover,summary:hover{color:var(--red)}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid #c38845;outline-offset:4px}
+h1,h2,h3,h4,p,figure,blockquote{margin:0;font-weight:400}
+img{display:block;width:100%;height:auto}
+.skip{position:fixed;top:-10em;left:2em;background:var(--paper);z-index:99}
+.skip:focus{top:1em}
+header{background:#0a1521;color:var(--ivory);display:grid;grid-template-columns:1fr min(61vw,1190px);grid-template-rows:1fr auto;position:relative;min-height:min(79vh,835px);overflow:hidden}
+.front,.opening{grid-column:1;text-align:center;z-index:1}
+.front{align-self:end;padding:clamp(52px,9vw,155px) 0 0}
+.front span{font-size:clamp(12px,1.18vw,20px);color:var(--gold);letter-spacing:.35em;padding-left:.35em}
+.front h1{font-size:clamp(44px,5.6vw,112px);line-height:1.48;padding:.26em 0 .08em .16em;letter-spacing:.16em}
+.front p{font-size:clamp(16px,1.41vw,25px);letter-spacing:.25em;padding-left:.25em}
+.lamp{grid-column:2;grid-row:1/3;position:relative;min-height:100%;isolation:isolate}
+.lamp .enlarge,.lamp img{width:100%;height:100%;object-fit:cover}
+.lamp .enlarge{position:absolute;inset:0;mask-image:linear-gradient(90deg,transparent,#000 28%)}
+.lamp img{object-position:47.5% center}
+.opening{padding:clamp(40px,7vw,144px) 0 clamp(42px,7.4vw,146px)}
+.opening blockquote{font:clamp(14px,1.43vw,25px)/1.8 Kai,"Kaiti SC",serif}
+.opening small{font:clamp(11px,.95vw,16px)/2 Song,serif;color:#c8b296}
+.opening a{display:block;width:max-content;margin:clamp(31px,3vw,64px) auto 0;color:var(--gold);font-size:16px;letter-spacing:.27em;transition:color .25s}
+.opening a:after,.opening a:before{content:'';display:inline-block;width:6px;height:6px;transform:rotate(45deg);vertical-align:middle;background:currentColor;margin:0 17px 2px 14px}
+.opening a:hover,.spine a:hover,.spine button:hover{color:#fff}
+.spine{display:grid;grid-template-columns:1fr auto 1fr;position:sticky;top:0;z-index:9;align-items:center;min-height:56px;background:var(--deep);color:var(--ivory);font-size:15px;border-top:1px solid #ffffff17;padding:0 4vw;letter-spacing:.12em}
+.spine>a{color:var(--gold);width:max-content;letter-spacing:.23em}
+.spine div{justify-self:end;display:flex;gap:25px;color:var(--gold)}
+.spine span{font-size:14px;color:#dcd0bc}
+#index{width:min(90%,var(--width));margin:auto;padding:clamp(54px,7vw,114px) 0 34px}
+.mast{display:flex;gap:1em;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.mast label{font-size:14px;color:var(--muted);margin-right:18px}
+.mast input{width:17em;max-width:58vw;padding:.33em .3em;font-size:16px;background:transparent;border:none;border-bottom:1px solid var(--line);border-radius:0}
+h2{font-size:clamp(30px,3.77vw,56px);line-height:1.43;letter-spacing:.05em;text-wrap:balance}
+.prompt{margin:1.3em 0 2.5em;font-size:15px;color:var(--muted)}
+.contents{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6%}
+.contents section{break-inside:avoid;padding:0 0 2.1em}
+.contents h3{color:var(--red);font-size:21px;letter-spacing:.11em;margin-bottom:.55em}
+.contents a{font-size:16px;padding:.31em 0;line-height:1.65}
+.contents a:not([hidden]){display:flex;align-items:baseline}
+.contents a span{font-size:13px;min-width:2.48em;color:var(--muted);font-variant-numeric:tabular-nums}
+article{margin:0 auto;padding:clamp(46px,6.35vw,110px) 5vw clamp(50px,6vw,96px);border-top:1px solid var(--line)}
+article>h2,article>.kicker,.read,aside,.flip{width:min(100%,var(--column));margin:auto}
+.kicker{color:var(--red);font-size:15px;letter-spacing:.13em;margin-bottom:.88em}
+article>figure{margin:2.04em auto 2em;width:min(100%,1000px)}
+.enlarge{display:block;cursor:zoom-in;background:#0a1421;overflow:hidden;width:100%;position:relative}
+.enlarge:after{content:'＋';position:absolute;right:15px;bottom:15px;color:var(--ivory);background:#0a1724c7;line-height:37px;width:37px;font-size:21px;opacity:.82;transition:opacity .35s}
+.enlarge:hover:after{opacity:1}
+figcaption{font-size:14px;line-height:1.75;margin-top:.87em;color:var(--muted)}
+.paper{width:min(66%,508px);padding-top:1em}
+.paper svg{display:block}
+.dark .paper svg path{fill:#d48d60}
+.paper figcaption{text-align:center}
+.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.read h3{font-size:1.29em;color:var(--red);margin:1.66em 0 .5em;line-height:1.5}
+.read p{margin:.88em 0;text-align:justify;overflow-wrap:break-word;line-break:strict}
+.read strong{font-weight:400;color:var(--red)}
+.read blockquote{font:1.32em/1.79 Kai,"Kaiti SC",serif;border-left:2px solid #b78040;padding-left:1.21em;color:var(--muted);margin:1.95em 0}
+aside{font-size:15px;margin-top:2.61em;color:var(--muted);line-height:1.8}
+aside h4{font-size:14px;margin-bottom:8px;letter-spacing:.14em}
+aside a{display:inline-block;margin-right:1.9em;padding:4px 0;color:var(--sea)}
+aside a:before{content:'◇';font-size:13px;display:inline-block;margin-right:8px;color:var(--red)}
+.flip{display:flex;justify-content:space-between;align-items:center;gap:1em;font-size:15px;margin-top:3.15em;color:var(--muted)}
+footer{padding:4em 5vw 6em;text-align:center;background:var(--deep);color:var(--ivory)}
+footer h2{font-size:29px;letter-spacing:.21em}
+footer p,details{font-size:14px;color:#c3b3a1;margin-top:1em}
+details summary{cursor:pointer;color:var(--gold)}
+details pre{max-width:680px;white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;margin:2em auto;line-height:1.6}
+dialog{width:100%;height:100%;max-width:none;max-height:none;background:#07111b;color:var(--ivory);border:none;padding:0;overflow:hidden}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog::backdrop{background:#07111b}
+html:has(dialog[open]){overflow:hidden}
+.wrap{overflow:auto;min-height:0}
+#large{width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.zoom #large{width:auto;height:auto;min-width:100%;cursor:zoom-out}
+.tools{display:flex;align-items:center;justify-content:center;gap:1.35em;padding:.67em 1.11em max(.94em,env(safe-area-inset-bottom))}
+.tools span{max-width:58em;text-align:center;font-size:14px;line-height:1.61;color:#d9cbb7}
+.tools button{font-size:16px;flex-shrink:0;color:var(--gold);line-height:2.4;min-width:34px}
+.tools button:hover{color:white}
+@media(max-width:1020px){
+  header{display:block;min-height:0}
+  .lamp .enlarge{position:relative;mask-image:none}
+  .lamp img{height:auto}
+  .front{padding:64px 26px 43px}
+  .front h1{font-size:clamp(43px,9.3vw,84px)}
+  .opening{padding:42px 0}
+  .opening blockquote{font-size:clamp(16px,3.5vw,23px)}
+  .opening small{font-size:14px}
+  .contents{column-gap:3%}
+}
+@media(max-width:665px){
+  body{font-size:17px}
+  .spine{font-size:14px;min-height:49px}
+  .spine span{display:none}
+  .spine div{grid-column:3;gap:20px}
+  .contents{grid-template-columns:1fr}
+  .contents a{font-size:17px}
+  .contents section{padding-bottom:1.45em}
+  .read blockquote{font-size:1.21em;padding-left:.8em}
+  .tools{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:0}
+  .tools span{grid-column:1/-1;grid-row:1;margin-bottom:7px}
+  .enlarge:after{width:29px;line-height:29px;bottom:8px;right:8px;font-size:17px}
+  .trio .enlarge:after{display:none}
+  .paper{width:89%}
+}
+@media print{
+  .spine,.mast div,.flip,.enlarge:after,footer details{display:none}
+  article{break-before:page;padding:0}
+  body{font-size:11pt;background:white;color:black;--column:96%}
+  header{display:block;color:black;min-height:0}
+  .lamp .enlarge{position:static;mask-image:none}
+  article>figure{width:76%}
+  .opening a{display:none}
+  aside a{font-size:9pt}
+}
+

@@ -1,0 +1,382 @@
+{
+  "name": "汴京鳌山",
+  "edition": "0.2-local-evaluation",
+  "scope": "本地评估，权利未定。条目下包含原文、对读与现代设计，不能据此将列出的所有文件视为史实。",
+  "sourceIndex": "00-史料与使用范围/史料与模型.json",
+  "objects": [
+    {
+      "id": "bj-aoshan-stage",
+      "name": "三门与灯山",
+      "question": "一处广场，能保留多少前场？",
+      "evidence": [
+        "S01",
+        "S02",
+        "S03",
+        "D01"
+      ],
+      "sourceLinks": [
+        "00-史料与使用范围/原书与模型.html#S01",
+        "00-史料与使用范围/原书与模型.html#S02",
+        "00-史料与使用范围/原书与模型.html#S03",
+        "00-史料与使用范围/原书与模型.html#D01"
+      ],
+      "layers": [
+        "A03_GATES",
+        "A09_STREET",
+        "A10_LAMP"
+      ],
+      "nodes": [
+        "Gates",
+        "Fence_L",
+        "Fence_R",
+        "Lamp_000"
+      ],
+      "files": [
+        {
+          "label": "概念评审页",
+          "path": "01-文旅点位比选/取图与套用.html",
+          "how": "替换实际点位和属地依据，打印为内部讨论页"
+        },
+        {
+          "label": "点位初筛",
+          "path": "01-文旅点位比选/点位比选.html",
+          "how": "输入净空，对照保留整景与主景的差异"
+        },
+        {
+          "label": "正面透明图",
+          "path": "01-文旅点位比选/透明拆件/S02-主景正投影.png",
+          "how": "用于总构图"
+        },
+        {
+          "label": "斜向透明图",
+          "path": "01-文旅点位比选/透明拆件/S02-主景侧观.png",
+          "how": "用于斜向概念草图"
+        },
+        {
+          "label": "白模",
+          "path": "01-文旅点位比选/Aoshan-White.glb",
+          "how": "导入当前模型，按需显隐分组"
+        },
+        {
+          "label": "分组尺寸",
+          "path": "01-文旅点位比选/分组与包络尺寸.csv",
+          "how": "回查范围"
+        },
+        {
+          "label": "平面 DXF",
+          "path": "01-文旅点位比选/平面.dxf",
+          "how": "叠场地底图"
+        },
+        {
+          "label": "正立面 DXF",
+          "path": "01-文旅点位比选/正立面.dxf",
+          "how": "比视线和高度"
+        },
+        {
+          "label": "侧立面 DXF",
+          "path": "01-文旅点位比选/侧立面.dxf",
+          "how": "看前后层次"
+        }
+      ]
+    },
+    {
+      "id": "bj-aoshan-dragons",
+      "name": "门上草龙",
+      "question": "需要重新画一条龙，还是改灯的位置？",
+      "evidence": [
+        "S04",
+        "D02",
+        "S03",
+        "D01"
+      ],
+      "sourceLinks": [
+        "00-史料与使用范围/原书与模型.html#S04",
+        "00-史料与使用范围/原书与模型.html#D02",
+        "00-史料与使用范围/原书与模型.html#S03",
+        "00-史料与使用范围/原书与模型.html#D01"
+      ],
+      "layers": [
+        "A04_DRAGON_L",
+        "A05_DRAGON_R",
+        "A03_GATES"
+      ],
+      "nodes": [
+        "Dragon_L",
+        "Dragon_R",
+        "DragonFrame_L",
+        "DragonFrame_R",
+        "Gates"
+      ],
+      "files": [
+        {
+          "label": "左龙",
+          "path": "01-文旅点位比选/透明拆件/S04-L-左龙.png",
+          "how": "图稿拼合，独立透明底"
+        },
+        {
+          "label": "右龙",
+          "path": "01-文旅点位比选/透明拆件/S04-R-右龙.png",
+          "how": "图稿拼合，独立透明底"
+        },
+        {
+          "label": "双龙独立工程",
+          "path": "05-双龙单件/Aoshan-Dragons.blend",
+          "how": "高精度 Blender 文件，可单独追加任意一条龙"
+        },
+        {
+          "label": "左龙白模",
+          "path": "05-双龙单件/Dragon-L-White.glb",
+          "how": "轻量占位与尺度比较"
+        },
+        {
+          "label": "右龙白模",
+          "path": "05-双龙单件/Dragon-R-White.glb",
+          "how": "轻量占位与尺度比较"
+        },
+        {
+          "label": "拆件说明",
+          "path": "05-双龙单件/先看这里.md",
+          "how": "材质、坐标、集合与史料的使用说明"
+        },
+        {
+          "label": "立面分层",
+          "path": "01-文旅点位比选/正立面.svg",
+          "how": "开关 A04 和 A05，比较遮挡"
+        },
+        {
+          "label": "去龙底稿",
+          "path": "03-院校复原课题/门楼起稿-正立面.svg",
+          "how": "两案起稿"
+        },
+        {
+          "label": "门楼白模",
+          "path": "03-院校复原课题/Gates-Study.glb",
+          "how": "只含门楼与山体"
+        },
+        {
+          "label": "两案评图",
+          "path": "03-院校复原课题/双龙评图-A3.pdf",
+          "how": "一页 A3 任务书与量规"
+        },
+        {
+          "label": "证据记录",
+          "path": "03-院校复原课题/取舍记录-空表.csv",
+          "how": "交图附表"
+        }
+      ]
+    },
+    {
+      "id": "bj-aoshan-puppets",
+      "name": "长竿纸人",
+      "question": "远观时，风里动的是什么？",
+      "evidence": [
+        "S05"
+      ],
+      "sourceLinks": [
+        "00-史料与使用范围/原书与模型.html#S05"
+      ],
+      "layers": [
+        "A06_PAPER",
+        "A09_STREET"
+      ],
+      "nodes": [
+        "Mast_L",
+        "Mast_R",
+        "Paper_0",
+        "Fence_L",
+        "Fence_R"
+      ],
+      "files": [
+        {
+          "label": "悬挂纸人",
+          "path": "01-文旅点位比选/透明拆件/S05-纸人.png",
+          "how": "独立插图，与长竿的关系由场景另定"
+        },
+        {
+          "label": "模型定位",
+          "path": "01-文旅点位比选/构件定位.csv",
+          "how": "筛选 Mast、Paper 与 SleeveWind"
+        },
+        {
+          "label": "立面分层",
+          "path": "01-文旅点位比选/正立面.svg",
+          "how": "显示 A06 观察高处悬点"
+        }
+      ]
+    },
+    {
+      "id": "bj-aoshan-jets",
+      "name": "指间飞泉",
+      "question": "观众站在山前能看到哪些证据？",
+      "evidence": [
+        "S06",
+        "S07"
+      ],
+      "sourceLinks": [
+        "00-史料与使用范围/原书与模型.html#S06",
+        "00-史料与使用范围/原书与模型.html#S07"
+      ],
+      "layers": [
+        "A07_LION",
+        "A08_ELEPHANT",
+        "A02_HOIST"
+      ],
+      "nodes": [
+        "Manjusri",
+        "Samantabhadra",
+        "Palm_L",
+        "Palm_R",
+        "Windlass",
+        "CisternWater"
+      ],
+      "files": [
+        {
+          "label": "文殊与青狮",
+          "path": "01-文旅点位比选/透明拆件/S06-L-文殊青狮.png",
+          "how": "单件无水流"
+        },
+        {
+          "label": "普贤与白象",
+          "path": "01-文旅点位比选/透明拆件/S06-R-普贤白象.png",
+          "how": "单件无水流"
+        },
+        {
+          "label": "出水特写",
+          "path": "00-史料与使用范围/图版/S06-文殊与普贤.webp",
+          "how": "水流三维推演"
+        },
+        {
+          "label": "展签示例",
+          "path": "00-史料与使用范围/展签与审稿示例.md",
+          "how": "对照原句"
+        },
+        {
+          "label": "小组共看",
+          "path": "02-研学带班/带班材料.html#group",
+          "how": "无屏时印第 2 页"
+        }
+      ]
+    },
+    {
+      "id": "bj-aoshan-hoist",
+      "name": "辘轳与木柜",
+      "question": "如何让提水和放水分开进行？",
+      "evidence": [
+        "S07",
+        "I01",
+        "S06"
+      ],
+      "sourceLinks": [
+        "00-史料与使用范围/原书与模型.html#S07",
+        "00-史料与使用范围/原书与模型.html#I01",
+        "00-史料与使用范围/原书与模型.html#S06"
+      ],
+      "layers": [
+        "A02_HOIST",
+        "A07_LION",
+        "A08_ELEPHANT"
+      ],
+      "nodes": [
+        "Windlass",
+        "CisternWater",
+        "Bucket",
+        "BucketFork",
+        "Bail",
+        "Manjusri",
+        "Samantabhadra",
+        "Palm_L",
+        "Palm_R"
+      ],
+      "files": [
+        {
+          "label": "提水架",
+          "path": "01-文旅点位比选/透明拆件/S07-山后提水架.png",
+          "how": "透明插图"
+        },
+        {
+          "label": "标注图",
+          "path": "02-研学带班/山后提水架-可编辑标注.svg",
+          "how": "按图层修改文字与引线"
+        },
+        {
+          "label": "机关教具",
+          "path": "02-研学带班/山后提水-离线教具.html",
+          "how": "演示山后提水、翻桶与入柜"
+        },
+        {
+          "label": "研学单",
+          "path": "02-研学带班/带班材料-A4.pdf",
+          "how": "打印 3 页带班材料"
+        },
+        {
+          "label": "动作模型",
+          "path": "04-游戏场景组件/aoshan/Aoshan-Hoist-Lite.glb",
+          "how": "在自己的场景中使用独立动画"
+        },
+        {
+          "label": "Godot 项目",
+          "path": "04-游戏场景组件/project.godot",
+          "how": "导入整个游戏目录，运行陈列场景"
+        },
+        {
+          "label": "接入说明",
+          "path": "04-游戏场景组件/README.md",
+          "how": "接收出水、入柜、周期结束信号"
+        }
+      ]
+    },
+    {
+      "id": "bj-aoshan-lamps",
+      "name": "灯体与收灯记载",
+      "question": "如何为另一条街取一件灯具？",
+      "evidence": [
+        "S02",
+        "S08"
+      ],
+      "sourceLinks": [
+        "00-史料与使用范围/原书与模型.html#S02",
+        "00-史料与使用范围/原书与模型.html#S08"
+      ],
+      "layers": [
+        "A03_GATES",
+        "A10_LAMP"
+      ],
+      "nodes": [
+        "Gates",
+        "Lamp_000"
+      ],
+      "files": [
+        {
+          "label": "悬灯 A",
+          "path": "04-游戏场景组件/aoshan/Lantern_A.glb",
+          "how": "顶端为挂点"
+        },
+        {
+          "label": "悬灯 B",
+          "path": "04-游戏场景组件/aoshan/Lantern_B.glb",
+          "how": "顶端为挂点"
+        },
+        {
+          "label": "悬灯 C",
+          "path": "04-游戏场景组件/aoshan/Lantern_C.glb",
+          "how": "顶端为挂点"
+        },
+        {
+          "label": "座灯",
+          "path": "04-游戏场景组件/aoshan/Lantern_Stand.glb",
+          "how": "底面为基准"
+        },
+        {
+          "label": "材质与模型尺寸",
+          "path": "04-游戏场景组件/asset-index.json",
+          "how": "灯具形制来自现代创作，收灯机制没有复原"
+        },
+        {
+          "label": "离场展签",
+          "path": "00-史料与使用范围/展签与审稿示例.md",
+          "how": "三鼓、灯球、鞭声与后续去向"
+        }
+      ]
+    }
+  ]
+}

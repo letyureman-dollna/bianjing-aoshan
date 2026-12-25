@@ -1,0 +1,118 @@
+{
+  "source": "song.blend / Aoshan-White.glb",
+  "reference": "S04",
+  "unit": "metre",
+  "preciseBlenderZUp": {
+    "L": {
+      "objects": [
+        "AS_Dragon_L",
+        "AS_DragonCrest_L",
+        "AS_DragonFrame_L",
+        "AS_DragonPaws_L",
+        "AS_DragonWicks_L",
+        "AS_Head_L"
+      ],
+      "polygons": 1100723,
+      "triangles": 2201986,
+      "bounds": [
+        [
+          -32.73100280761719,
+          -10.905388832092285,
+          6.5
+        ],
+        [
+          -3.081711530685425,
+          2.9337353706359863,
+          22.242279052734375
+        ]
+      ]
+    },
+    "R": {
+      "objects": [
+        "AS_Dragon_R",
+        "AS_DragonCrest_R",
+        "AS_DragonFrame_R",
+        "AS_DragonPaws_R",
+        "AS_DragonWicks_R",
+        "AS_Head_R"
+      ],
+      "polygons": 1100714,
+      "triangles": 2201968,
+      "bounds": [
+        [
+          3.0800249576568604,
+          -10.905388832092285,
+          6.5
+        ],
+        [
+          32.73096466064453,
+          2.9337353706359863,
+          22.24209976196289
+        ]
+      ]
+    },
+    "materials": 29,
+    "images": [
+      "dragon-ground.webp",
+      "dragon-normal.webp",
+      "dragon.webp",
+      "patina-color.webp",
+      "patina-normal.webp",
+      "patina-rough.webp",
+      "roughwood-color.webp",
+      "roughwood-normal.webp",
+      "roughwood-rough.webp"
+    ]
+  },
+  "whiteGLBYUp": [
+    {
+      "file": "Dragon-L-White.glb",
+      "code": "L",
+      "offset": [
+        -17.9,
+        6.5,
+        4
+      ],
+      "box": {
+        "min": [
+          -14.72680745124817,
+          0.00013883570732442507,
+          -6.933792352676392
+        ],
+        "max": [
+          14.809865498542784,
+          15.74038658053466,
+          6.860190749168396
+        ]
+      },
+      "triangles": 47252,
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "file": "Dragon-R-White.glb",
+      "code": "R",
+      "offset": [
+        17.9,
+        6.5,
+        4
+      ],
+      "box": {
+        "min": [
+          -14.801872038841246,
+          0.00016396886156400114,
+          -6.933780670166016
+        ],
+        "max": [
+          14.726375436782838,
+          15.740099686467696,
+          6.692237973213196
+        ]
+      },
+      "triangles": 46989,
+      "errors": 0,
+      "warnings": 0
+    }
+  ],
+  "status": "Licensed under CC BY 4.0 by letyureman-dollna (see LICENSE and RIGHTS.md)."
+}

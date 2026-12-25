@@ -1,0 +1,10 @@
+# Python 3.12–3.13。Blender 的 bpy 由 Blender 自身提供。
+Pillow>=11.2
+numpy>=2.1
+scipy>=1.14
+fonttools>=4.55
+Brotli>=1.1
+PyMuPDF>=1.25
+beautifulsoup4>=4.13
+markdown-it-py>=3
+Shapely>=2.1

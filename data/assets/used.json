@@ -1,0 +1,308 @@
+{
+  "roughwood": {
+    "name": "rough_wood",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/rough_wood",
+    "files": [
+      {
+        "file": "art/maps/roughwood-color.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_diff_1k.jpg",
+        "use": "public/textures/roughwood-color.webp",
+        "bytes": 567074
+      },
+      {
+        "file": "art/maps/roughwood-normal.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_nor_gl_1k.jpg",
+        "use": "public/textures/roughwood-normal.webp",
+        "bytes": 790334
+      },
+      {
+        "file": "art/maps/roughwood-rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_wood/rough_wood_rough_1k.jpg",
+        "use": "public/textures/roughwood-rough.webp",
+        "bytes": 195056
+      }
+    ]
+  },
+  "patina": {
+    "name": "rusty_metal_03",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/rusty_metal_03",
+    "files": [
+      {
+        "file": "art/maps/patina-color.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_03/rusty_metal_03_diff_1k.jpg",
+        "use": "public/textures/patina-color.webp",
+        "bytes": 781056
+      },
+      {
+        "file": "art/maps/patina-normal.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_03/rusty_metal_03_nor_gl_1k.jpg",
+        "use": "public/textures/patina-normal.webp",
+        "bytes": 582177
+      },
+      {
+        "file": "art/maps/patina-rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_03/rusty_metal_03_rough_1k.jpg",
+        "use": "public/textures/patina-rough.webp",
+        "bytes": 406559
+      }
+    ]
+  },
+  "paving": {
+    "name": "monastery_stone_floor",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/monastery_stone_floor",
+    "files": [
+      {
+        "file": "art/maps/paving-color.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/monastery_stone_floor/monastery_stone_floor_diff_2k.jpg",
+        "use": "public/textures/paving-color.webp",
+        "bytes": 3021140
+      },
+      {
+        "file": "art/maps/paving-normal.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/monastery_stone_floor/monastery_stone_floor_nor_gl_2k.jpg",
+        "use": "public/textures/paving-normal.webp",
+        "bytes": 4248820
+      },
+      {
+        "file": "art/maps/paving-rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/monastery_stone_floor/monastery_stone_floor_rough_2k.jpg",
+        "use": "public/textures/paving-rough.webp",
+        "bytes": 1744682
+      }
+    ]
+  },
+  "timber": {
+    "name": "lacquered_cherry_wood",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/lacquered_cherry_wood",
+    "files": [
+      {
+        "file": "art/maps/timber-color.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_diff_1k.jpg",
+        "use": "public/textures/timber-color.webp",
+        "bytes": 618034
+      },
+      {
+        "file": "art/maps/timber-normal.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_nor_gl_1k.jpg",
+        "use": "public/textures/timber-normal.webp",
+        "bytes": 66478
+      },
+      {
+        "file": "art/maps/timber-rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/lacquered_cherry_wood/lacquered_cherry_wood_rough_1k.jpg",
+        "use": "public/textures/timber-rough.webp",
+        "bytes": 578380
+      }
+    ]
+  },
+  "mountain": {
+    "name": "marble_cliff_02",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/marble_cliff_02",
+    "files": [
+      {
+        "file": "art/maps/mountain-color.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_02/marble_cliff_02_diff_1k.jpg",
+        "use": "public/textures/mountain-color.webp",
+        "bytes": 1180448
+      },
+      {
+        "file": "art/maps/mountain-normal.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_02/marble_cliff_02_nor_gl_1k.jpg",
+        "use": "public/textures/mountain-normal.webp",
+        "bytes": 1313569
+      },
+      {
+        "file": "art/maps/mountain-rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_cliff_02/marble_cliff_02_rough_1k.jpg",
+        "use": "public/textures/mountain-rough.webp",
+        "bytes": 633675
+      }
+    ]
+  },
+  "satin": {
+    "name": "crepe_satin",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/crepe_satin",
+    "files": [
+      {
+        "file": "art/maps/satin-color.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/crepe_satin/crepe_satin_diff_1k.jpg",
+        "use": "public/textures/satin-color.webp",
+        "bytes": 604348
+      },
+      {
+        "file": "art/maps/satin-normal.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/crepe_satin/crepe_satin_nor_gl_1k.jpg",
+        "use": "public/textures/satin-normal.webp",
+        "bytes": 696153
+      },
+      {
+        "file": "art/maps/satin-rough.jpg",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/crepe_satin/crepe_satin_rough_1k.jpg",
+        "use": "public/textures/satin-rough.webp",
+        "bytes": 824959
+      }
+    ]
+  },
+  "elephant": {
+    "name": "carved_wooden_elephant",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/carved_wooden_elephant",
+    "files": [
+      {
+        "file": "art/library/carved_wooden_elephant/carved_wooden_elephant_1k.gltf",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/carved_wooden_elephant/carved_wooden_elephant_1k.gltf",
+        "use": "WhiteElephant 四足着地点与步态参照",
+        "bytes": 2791
+      },
+      {
+        "file": "art/library/carved_wooden_elephant/carved_wooden_elephant.bin",
+        "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/carved_wooden_elephant/carved_wooden_elephant.bin",
+        "use": "WhiteElephant 四足着地点与步态参照",
+        "bytes": 69760
+      }
+    ]
+  },
+  "sky": {
+    "name": "qwantani_dusk_1_puresky",
+    "license": "CC0-1.0",
+    "url": "https://polyhaven.com/a/qwantani_dusk_1_puresky",
+    "files": [
+      {
+        "file": "art/maps/sky.hdr",
+        "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_dusk_1_puresky_2k.hdr",
+        "use": "public/textures/sky.hdr",
+        "bytes": 3858804
+      }
+    ]
+  },
+  "moon": {
+    "name": "NASA Scientific Visualization Studio / CGI Moon Kit",
+    "url": "https://svs.gsfc.nasa.gov/4720/",
+    "license": "NASA media guidelines / NASA GSFC, Arizona State University",
+    "files": [
+      {
+        "source": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_2k.jpg",
+        "use": "public/textures/moon.jpg"
+      }
+    ]
+  },
+  "silk": {
+    "name": "上元灯录 · 仙人骑鹤、松鹤、宝相花与织锦",
+    "origin": "art/paint/纹样提示词.md",
+    "files": [
+      {
+        "source": "art/paint/silk.png",
+        "use": "public/textures/silk.webp"
+      }
+    ]
+  },
+  "weaves": {
+    "name": "上元灯录 · 梅枝、莲鲤、团窠和石榴锦",
+    "origin": "art/paint/纹样提示词.md",
+    "files": [
+      {
+        "source": "art/paint/weaves.png",
+        "use": "public/textures/weaves.webp"
+      }
+    ]
+  },
+  "blossom": {
+    "name": "上元灯录 · 梅鸟、蝶牡丹、双鱼和团花",
+    "origin": "art/paint/纹样提示词.md",
+    "files": [
+      {
+        "source": "art/paint/blossom.png",
+        "use": "public/textures/blossom.webp"
+      }
+    ]
+  },
+  "kasaya": {
+    "name": "上元灯录 · 缠枝、对鸟、花蔓、团花与金线起伏",
+    "origin": "tools/brocade.mjs",
+    "files": [
+      {
+        "source": "art/paint/kasaya.svg",
+        "use": "public/textures/kasaya.webp"
+      },
+      {
+        "source": "tools/brocade.mjs",
+        "use": "public/textures/kasaya-normal.webp"
+      }
+    ]
+  },
+  "gesso": {
+    "name": "上元灯录 · 面部矿物敷色与细颗粒",
+    "origin": "tools/gesso.mjs",
+    "files": [
+      {
+        "source": "art/paint/gesso.png",
+        "use": "public/textures/gesso.webp"
+      }
+    ]
+  },
+  "dragon": {
+    "name": "上元灯录 · 青碧与石青鳞面、朱金火焰和铜黄虹膜",
+    "origin": "tools/dragon-ink.mjs",
+    "files": [
+      {
+        "source": "art/paint/dragon.png",
+        "use": "public/textures/dragon.webp"
+      },
+      {
+        "source": "tools/dragon-ink.mjs",
+        "use": "public/textures/dragon-normal.webp"
+      }
+    ]
+  },
+  "fired": {
+    "name": "上元灯录 · 窑釉深浅、纹理与开片",
+    "origin": "tools/craft-maps.mjs",
+    "files": [
+      {
+        "source": "art/paint/fired.png",
+        "use": "public/textures/fired.webp"
+      }
+    ]
+  },
+  "loom": {
+    "name": "上元灯录 · 经纬组织、纤维和透光起伏",
+    "origin": "tools/craft-maps.mjs",
+    "files": [
+      {
+        "source": "art/paint/loom.png",
+        "use": "public/textures/loom.webp"
+      }
+    ]
+  },
+  "lintels": {
+    "name": "汴京鳌山 · 三门与宣和大牌",
+    "origin": "tools/sign-relief.py",
+    "license": "LXGW WenKai / SIL OFL 1.1，字形转为实体轮廓",
+    "files": [
+      {
+        "source": "art/paint/signs.svg",
+        "use": "art/paint/lintels.json"
+      },
+      {
+        "source": "art/paint/lintels.json",
+        "use": "四块匾额，共 19 个浮雕金字"
+      }
+    ]
+  },
+  "scales": {
+    "name": "汴京鳌山 · 双龙鳞面底纹",
+    "origin": "tools/dragon-ground.mjs",
+    "files": [
+      {
+        "source": "art/paint/dragon-ground.png",
+        "use": "public/textures/dragon-ground.webp"
+      }
+    ]
+  }
+}

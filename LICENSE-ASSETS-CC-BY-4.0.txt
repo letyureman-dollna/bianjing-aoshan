@@ -1,0 +1,38 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 letyureman-dollna
+
+Original 3D models, animations, CAD/SVG drawings, rendered plates, transparent
+cutouts, video/audio renders, modern chronicle prose, and research commentary in
+this repository and its official GitHub Releases are licensed under the Creative
+Commons Attribution 4.0 International License.
+
+Canonical legal text:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Human-readable summary:
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format for any
+  purpose, even commercially.
+- Adapt — remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made. You may do so in any reasonable manner, but
+  not in any way that suggests the licensor endorses you or your use.
+- No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license permits.
+
+Recommended attribution line (English):
+  Bianjing Aoshan (Northern Song Lantern Mountain), by letyureman-dollna,
+  https://github.com/letyureman-dollna/bianjing-aoshan, CC BY 4.0.
+  [Optional: describe modifications. Note: 3D structure and dimensions include
+  modern interpretive reconstruction.]
+
+推荐署名格式（中文）：
+  《汴京鳌山 · 上元灯录》，作者 letyureman-dollna，项目地址
+  https://github.com/letyureman-dollna/bianjing-aoshan ，采用 CC BY 4.0 许可。
+  ［可选：说明修改内容。涉及造型与尺寸时请注明“三维推演”。］

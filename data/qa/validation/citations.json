@@ -1,0 +1,226 @@
+{
+  "method": "引文与留存电子本逐字核对，略去标点和空格。书目链接与留存来源比对。未校定底本，未检验网站长期可用性。",
+  "counts": {
+    "topics": 10,
+    "sources": 8,
+    "links": 20,
+    "quotedLabels": 8,
+    "bookQuotes": 8,
+    "terms": 25
+  },
+  "sources": {
+    "dongjing6": {
+      "source": "孟元老《东京梦华录》卷六",
+      "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+      "digest": "cc2d4c411c54ae6bbcf19cd3047cd87c8fa98e15485b28b991efa65a1102309e",
+      "matched": [
+        "上燈山尖高處",
+        "如雙龍飛走",
+        "風動宛若飛仙",
+        "宣和與民同樂"
+      ],
+      "topics": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "chapters": [
+        {
+          "id": 2,
+          "quote": "正月十五日元宵，大內前自歲前冬至後，開封府絞縛山棚，立木正對宣德樓。"
+        },
+        {
+          "id": 3,
+          "quote": "彩山左右，以彩結文殊、普賢，跨獅子白象，各於手指出水五道，其手搖動。"
+        },
+        {
+          "id": 4,
+          "quote": "用轆轤絞水上燈山尖高處，用木櫃貯之，逐時放下，如瀑布狀。"
+        },
+        {
+          "id": 6,
+          "quote": "各以草把縛成戲龍之狀，用青幕遮籠，草上密置燈燭數萬盞，望之蜿蜒如雙龍飛走。"
+        },
+        {
+          "id": 7,
+          "quote": "內設兩長竿高數十丈，以繪彩結束，紙糊百戲人物，懸於竿上，風動宛若飛仙。"
+        },
+        {
+          "id": 9,
+          "quote": "橫列三門，各有彩結金書大牌。"
+        }
+      ],
+      "labels": [
+        {
+          "title": "三门与金书大牌",
+          "quote": "橫列三門，各有彩結金書大牌，中曰『都門道』，左右曰『左右禁衛之門』，上有大牌曰『宣和與民同樂』。"
+        },
+        {
+          "title": "水从指间来",
+          "quote": "各於手指出水五道，其手搖動。用轆轤絞水上燈山尖高處，用木櫃貯之，逐時放下，如瀑布狀。"
+        },
+        {
+          "title": "草把缚成双龙",
+          "quote": "各以草把縛成戲龍之狀，用青幕遮籠，草上密置燈燭數萬盞，望之蜿蜒如雙龍飛走。"
+        },
+        {
+          "title": "长竿上的百戏",
+          "quote": "內設兩長竿高數十丈，以繪彩結束，紙糊百戲人物，懸於竿上，風動宛若飛仙。"
+        }
+      ]
+    },
+    "extract-shidianDJ": {
+      "source": "《东京梦华录》识典古籍本",
+      "url": "https://www.shidianguji.com/book/HY0001/chapter/HY0001_54",
+      "digest": "7533e8d0f71c4bfb48ecb31a9ebf9908aeafda2c81f43dbbf811c12543494505",
+      "matched": [
+        "绞水",
+        "宣和与民同乐",
+        "都门道",
+        "各于手指出水五道"
+      ],
+      "topics": [
+        2,
+        3,
+        4,
+        7,
+        9
+      ],
+      "chapters": [],
+      "labels": []
+    },
+    "extract-song113": {
+      "source": "《宋史》卷一百十三",
+      "url": "https://zh.wikisource.org/zh-hant/宋史_(維基文庫點校本)/卷113",
+      "digest": "c663bad1b1022f5ba075789c8293ac04a79f5b6954112fd0e27f0e226863f195",
+      "matched": [
+        "皇城雉堞",
+        "張樂陳燈"
+      ],
+      "topics": [
+        2
+      ],
+      "chapters": [],
+      "labels": [
+        {
+          "title": "观灯的街道",
+          "quote": "東華、左右掖門、東西角樓、城門大道、大宮觀寺院，悉起山棚，張樂陳燈，皇城雉堞亦遍設之。"
+        }
+      ]
+    },
+    "xuane": {
+      "source": "《大宋宣和遗事》元集",
+      "url": "https://zh.wikisource.org/zh-hant/大宋宣和遺事",
+      "digest": "7bea7b6ed2ae9820d3305d2a604cda5774bfc1e1f16d0ed6da3a1809da08ff6e",
+      "matched": [
+        "長一十六丈",
+        "闊二百六十五步",
+        "宣和綵山",
+        "鼇山"
+      ],
+      "topics": [
+        6,
+        8,
+        10
+      ],
+      "chapters": [
+        {
+          "id": 10,
+          "quote": "夜州裡底喚做山柵，內前的喚做鼇山。"
+        }
+      ],
+      "labels": [
+        {
+          "title": "“鳌山”的称呼",
+          "quote": "夜州裡底喚做山柵，內前的喚做鼇山。"
+        }
+      ]
+    },
+    "yulan196": {
+      "source": "《太平御览》卷一百九十六",
+      "url": "https://zh.wikisource.org/zh-hant/太平御覽/0196",
+      "digest": "3ab9f95a5e8e33f538371bd33efa14310e1ab23d9bd5fce3542932cfb057005a",
+      "matched": [
+        "銅龍吐水",
+        "銅仙人銜杯"
+      ],
+      "topics": [
+        8
+      ],
+      "chapters": [
+        {
+          "id": 8,
+          "quote": "激上河水，銅龍吐水，銅仙人銜杯，受水下注。"
+        }
+      ],
+      "labels": [
+        {
+          "title": "宋以前也有水戏",
+          "quote": "激上河水，銅龍吐水，銅仙人銜杯，受水下注。"
+        }
+      ]
+    },
+    "extract-paperFull": {
+      "source": "王群韬〈元宵鳌山灯的历史演变〉",
+      "url": "https://www.thepaper.cn/newsDetail_forward_21719740",
+      "digest": "5c5ce5e8c2890b7b44d7639f7abd549f770e561de65085db08e711542828aa81",
+      "matched": [
+        "宣和五年",
+        "高一十六丈",
+        "三百六十五步"
+      ],
+      "topics": [
+        8
+      ],
+      "chapters": [],
+      "labels": []
+    },
+    "extract-yue": {
+      "source": "柳永《迎新春》识典本",
+      "url": "https://www.shidianguji.com/book/CADAL02110332/chapter/1mnxdzm9xwt22",
+      "digest": "342356f8d5657a1203c0a7e75cb8b13ca153565f7ab07dd1b06f0f1051f40b27",
+      "matched": [
+        "十里燃绛树",
+        "鳌山耸",
+        "喧喧箫鼓"
+      ],
+      "topics": [
+        10
+      ],
+      "chapters": [],
+      "labels": [
+        {
+          "title": "十里燃绛树",
+          "quote": "十里燃绛树，鳌山耸，喧喧箫鼓。"
+        }
+      ]
+    },
+    "extract-liu2": {
+      "source": "柳永《迎新春》通行异文",
+      "url": "https://www.gushiwen.cn/shiwenv_5d825c649306.aspx",
+      "digest": "75d76b28fd439d2d3d6065bada815c181f335c9710b3adeb845937dc41a7fcf0",
+      "matched": [
+        "十里然绛树",
+        "鳌山耸",
+        "喧天箫鼓"
+      ],
+      "topics": [
+        10
+      ],
+      "chapters": [],
+      "labels": []
+    }
+  },
+  "inputs": {
+    "research": "abbd0039ad17a70f1e0555f091d13af5a3eb325ff8438b28beef83a53e61dd9b",
+    "table": "ca4f47e419ffce859a86a1982fae5352d774fba313d87bce66b1bf570e476e7e",
+    "lookup": "ca71e772f07f22e0b716166e89971f4e5439a6c766c13dc1ceebf848f6c846f6",
+    "labels": "367df290a0235294e5d48eccf99a282ec69460472f8dc9abc0c53036667c31d2",
+    "links": "5e68040077102f26386a11d899187e1c69b2ad8b08dfc5960e51072eeb52ab6b"
+  },
+  "sha256": "d0a3e14518b1a69079d588fe814365612f348680791ddee9dc67cb2625f5e3f4"
+}

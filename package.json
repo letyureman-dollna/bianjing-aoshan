@@ -1,0 +1,27 @@
+{
+  "name": "shangyuan-lanterns",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base ./ --outDir delivery/viewer --emptyOutDir=false",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node tools/check.mjs",
+    "offline": "node tools/offline.mjs",
+    "motion": "node tools/bake-motion.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.2.1",
+    "@gltf-transform/extensions": "^4.2.1",
+    "@gltf-transform/functions": "^4.2.1",
+    "esbuild": "0.28.2",
+    "linkedom": "0.18.15",
+    "meshoptimizer": "^0.24.0",
+    "sharp": "0.35.6",
+    "vite": "^7.2.2"
+  }
+}

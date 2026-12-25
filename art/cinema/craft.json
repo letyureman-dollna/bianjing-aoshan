@@ -1,0 +1,524 @@
+[
+  {
+    "scene": "song",
+    "id": "sg-top",
+    "eye": [
+      8.732,
+      30.578,
+      4.347
+    ],
+    "look": [
+      6.123,
+      28.831,
+      0.418
+    ],
+    "fov": 31.6,
+    "ev": 0.697,
+    "focus": 3.34,
+    "shift": -0.525,
+    "frame": 1,
+    "index": 0,
+    "label": "飞檐",
+    "title": "阁角垂铎",
+    "caption": "两坡瓦垄在翘角相会。梁头的铜环下，风铎悬在团灯旁。",
+    "ref": 0,
+    "hit": 1.383,
+    "width": 1.238,
+    "portrait": 0.879,
+    "clearance": 1.07,
+    "stop": 3.85
+  },
+  {
+    "scene": "song",
+    "id": "sg-brooch",
+    "eye": [
+      6.105,
+      8.352,
+      8.811
+    ],
+    "look": [
+      5.234,
+      8.157,
+      7.736
+    ],
+    "fov": 29.72,
+    "ev": 0.691,
+    "focus": 1.91,
+    "shift": -0.015,
+    "frame": 1,
+    "index": 0,
+    "label": "瓦当",
+    "title": "滴水与莲纹瓦当",
+    "caption": "仰瓦尽头垂下尖嘴，筒瓦用莲花封口。灯盏从檐边探出。",
+    "ref": 0,
+    "hit": 0.908,
+    "width": 0.974,
+    "portrait": 0.887,
+    "clearance": 1.07,
+    "stop": 5.3
+  },
+  {
+    "scene": "song",
+    "id": "sg-crest",
+    "eye": [
+      3.416,
+      11.314,
+      7.128
+    ],
+    "look": [
+      2.246,
+      10.71,
+      4.412
+    ],
+    "fov": 31.72,
+    "ev": 0.61,
+    "focus": 4.1,
+    "shift": -0.16,
+    "frame": 1,
+    "index": 0,
+    "label": "脊吻",
+    "title": "卷尾衔脊",
+    "caption": "沿卷尾细看，鳞片逐行错开，眉弓下一点青釉嵌在金边里。",
+    "ref": 0,
+    "hit": 1.013,
+    "width": 0.936,
+    "portrait": 0.887,
+    "clearance": 1.177,
+    "stop": 2.69
+  },
+  {
+    "scene": "song",
+    "id": "sg-balcony",
+    "eye": [
+      6.691,
+      27.38,
+      2.674
+    ],
+    "look": [
+      4.36,
+      27.201,
+      -0.137
+    ],
+    "fov": 40,
+    "ev": 0.416,
+    "focus": 3.29,
+    "shift": -0.282,
+    "frame": 1,
+    "index": 0,
+    "label": "檐灯",
+    "title": "琼楼灯影",
+    "caption": "团灯与六方灯相间。圆处用细篾撑起，折面沿朱棱压边。",
+    "ref": 0,
+    "hit": 1.077,
+    "width": 1.27,
+    "portrait": 0.887,
+    "clearance": 1.07,
+    "stop": 3.85
+  },
+  {
+    "scene": "song",
+    "id": "sg-white",
+    "eye": [
+      4.994,
+      4.624,
+      8.523
+    ],
+    "look": [
+      6.023,
+      4.109,
+      5.679
+    ],
+    "fov": 40.9,
+    "ev": 0.389,
+    "focus": 3.88,
+    "shift": -0.396,
+    "frame": 1,
+    "index": 0,
+    "label": "莲鲤",
+    "title": "莲鲤映绢",
+    "caption": "一尾鱼从灯骨旁游过。转到折角，另一面是梅枝。",
+    "ref": 0,
+    "hit": 0,
+    "width": 0.962,
+    "portrait": 0.887,
+    "clearance": 1.07,
+    "stop": 3.46
+  },
+  {
+    "scene": "song",
+    "id": "sg-spool",
+    "eye": [
+      6.358,
+      3.499,
+      6.782
+    ],
+    "look": [
+      5.956,
+      3.589,
+      5.772
+    ],
+    "fov": 36.82,
+    "ev": 0.465,
+    "focus": 1.26,
+    "shift": -0.292,
+    "frame": 1,
+    "index": 0,
+    "label": "珠穗",
+    "title": "金丝系珠",
+    "caption": "细链顺着灯足垂成弧线，红坠与青珠相间，穗头缠着金线。",
+    "ref": 0,
+    "hit": 0,
+    "width": 1.119,
+    "portrait": 0.872,
+    "clearance": 1.07,
+    "stop": 4.809
+  },
+  {
+    "scene": "song",
+    "id": "sg-eight",
+    "eye": [
+      9.831,
+      4.539,
+      7.812
+    ],
+    "look": [
+      8.474,
+      4.149,
+      5.69
+    ],
+    "fov": 39.61,
+    "ev": 0.416,
+    "focus": 3.42,
+    "shift": -0.394,
+    "frame": 1,
+    "index": 0,
+    "label": "八棱",
+    "title": "窗前八棱灯",
+    "caption": "一层卷叶压在斜肩上，转角的珠钉接住上下两道金边。",
+    "ref": 0,
+    "hit": 0,
+    "width": 1.014,
+    "portrait": 0.887,
+    "clearance": 1.07,
+    "stop": 3.61
+  },
+  {
+    "scene": "song",
+    "id": "sg-city",
+    "eye": [
+      21.327,
+      5.55,
+      42.505
+    ],
+    "look": [
+      23.061,
+      4.881,
+      38.983
+    ],
+    "fov": 39,
+    "ev": 0.477,
+    "focus": 3.48,
+    "shift": -0.46,
+    "frame": 1,
+    "index": 0,
+    "label": "御街",
+    "title": "街灯莲座",
+    "caption": "托座从柱头向两侧挑起。后面的灯绳从托下牵到下一根灯柱。",
+    "ref": 5,
+    "hit": 0,
+    "width": 1.071,
+    "portrait": 0.838,
+    "clearance": 1.07,
+    "stop": 3.85
+  },
+  {
+    "scene": "song",
+    "id": "sg-arcade",
+    "eye": [
+      25.672,
+      3.985,
+      51.035
+    ],
+    "look": [
+      29,
+      3.482,
+      52.189
+    ],
+    "fov": 38.47,
+    "ev": 0.474,
+    "focus": 3.18,
+    "shift": -0.391,
+    "frame": 1,
+    "index": 0,
+    "label": "两廊",
+    "title": "廊下灯市",
+    "caption": "隔窗看灯，朱柱之间的梅枝和游鱼随转面交替出现。",
+    "ref": 5,
+    "hit": 0,
+    "width": 1.342,
+    "portrait": 0.822,
+    "clearance": 1.07,
+    "stop": 3.85
+  },
+  {
+    "scene": "song",
+    "id": "sg-rosette",
+    "eye": [
+      -1.419,
+      38.316,
+      -0.792
+    ],
+    "look": [
+      0,
+      37.117,
+      -4.184
+    ],
+    "fov": 41.89,
+    "ev": 0.283,
+    "focus": 3.8,
+    "shift": -0.591,
+    "frame": 1,
+    "index": 0,
+    "label": "顶灯",
+    "title": "山巅一盏",
+    "caption": "在重檐最高处，八棱灯立在一圈向上托起的花瓣里。",
+    "ref": 0,
+    "hit": 0.925,
+    "width": 0.991,
+    "portrait": 0.887,
+    "clearance": 1.172,
+    "stop": 3.85
+  },
+  {
+    "scene": "song",
+    "id": "sg-inscription",
+    "eye": [
+      4.202,
+      5.713,
+      12.812
+    ],
+    "look": [
+      0.228,
+      6.663,
+      6.944
+    ],
+    "fov": 30.6,
+    "ev": 0.707,
+    "focus": 1.223,
+    "shift": 0,
+    "frame": 1,
+    "index": 0,
+    "label": "门额",
+    "title": "金书都门道",
+    "caption": "从右向左读“都门道”。侧过身，能看清笔画边沿的一线金光。",
+    "ref": 0,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 3.34,
+    "hit": 1.215
+  },
+  {
+    "scene": "song",
+    "id": "sg-ceiling",
+    "eye": [
+      0.717,
+      3.658,
+      4.556
+    ],
+    "look": [
+      0.0,
+      6.35,
+      5.434
+    ],
+    "fov": 38,
+    "ev": 0.813,
+    "focus": 1.223,
+    "shift": 0,
+    "frame": 1,
+    "index": 0,
+    "label": "平棊",
+    "title": "灯下八角莲花",
+    "caption": "走到灯下抬头，梁格之间藏着一朵八角框里的重瓣莲花。",
+    "ref": 0,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 2.87
+  },
+  {
+    "scene": "song",
+    "id": "sg-screen",
+    "eye": [
+      1.021,
+      3.222,
+      1.19
+    ],
+    "look": [
+      3.468,
+      3.341,
+      -1.97
+    ],
+    "fov": 32,
+    "ev": 0.773,
+    "focus": 1.42,
+    "shift": -0.385,
+    "frame": 1,
+    "index": 0,
+    "label": "隔扇",
+    "title": "隔扇透光",
+    "caption": "绢面透出暖光。直棂中央一字排开的花心，每扇各有一枚。",
+    "ref": 0,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 3.17
+  },
+  {
+    "scene": "song",
+    "id": "sg-paint",
+    "eye": [
+      -8.373,
+      5.514,
+      8.196
+    ],
+    "look": [
+      -10.551,
+      5.418,
+      5.086
+    ],
+    "fov": 36,
+    "ev": 0.664,
+    "focus": 1.42,
+    "shift": 0,
+    "frame": 1,
+    "index": 0,
+    "label": "画绢",
+    "title": "画绢与小盏",
+    "caption": "框上分层挑出小盏。灯焰贴着画绢，一路照到鹤羽与云头。",
+    "ref": 0,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 2.99,
+    "hit": 0.761
+  },
+  {
+    "scene": "song",
+    "id": "sg-cranes",
+    "eye": [
+      0.017,
+      2.536,
+      -1.961
+    ],
+    "look": [
+      0,
+      3.12,
+      -10.932
+    ],
+    "fov": 41,
+    "ev": 0.813,
+    "focus": 1.223,
+    "shift": 0,
+    "frame": 1,
+    "index": 0,
+    "label": "双鹤",
+    "title": "灯影照双鹤",
+    "caption": "门道尽头，双鹤在红云间相望。木屏后就是山背的水架。",
+    "ref": 0,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 3.72
+  },
+  {
+    "scene": "song",
+    "id": "sg-corridor",
+    "eye": [
+      0.102,
+      1.92,
+      11.588
+    ],
+    "look": [
+      0,
+      4.617,
+      3.988
+    ],
+    "fov": 49,
+    "ev": 0.756,
+    "focus": 1.223,
+    "shift": 0,
+    "frame": 1,
+    "index": 0,
+    "label": "门道",
+    "title": "穿过彩棚",
+    "caption": "五道横梁依次排开。横披压低了视线，灯列把人引向山后。",
+    "ref": 0,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 4.2
+  },
+  {
+    "scene": "song",
+    "id": "sg-wheel",
+    "eye": [
+      3.918,
+      26.066,
+      -17.542
+    ],
+    "look": [
+      1.448,
+      25.674,
+      -15.18
+    ],
+    "fov": 38,
+    "ev": 0.787,
+    "focus": 1.42,
+    "shift": 0,
+    "frame": 20,
+    "index": 5,
+    "label": "轮辋",
+    "title": "轮辋与绳筒",
+    "caption": "轮缘的弧木分段接合，双股麻绳沿卷筒排开。",
+    "ref": 1,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 3.63,
+    "hit": 0.8,
+    "back": true,
+    "control": "water"
+  },
+  {
+    "scene": "song",
+    "id": "sg-pivot",
+    "eye": [
+      2.827,
+      24.923,
+      -18.097
+    ],
+    "look": [
+      0.251,
+      23.779,
+      -15.456
+    ],
+    "fov": 39,
+    "ev": 0.825,
+    "focus": 1.42,
+    "shift": 0,
+    "frame": 49,
+    "index": 5,
+    "label": "短轴",
+    "title": "桶耳入托",
+    "caption": "提梁牵起木桶。两侧短轴落在托座里，右边的拨销跟着摇柄转动。",
+    "ref": 1,
+    "width": 1.26,
+    "portrait": 0.835,
+    "clearance": 1.051,
+    "stop": 3.72,
+    "hit": 0.731,
+    "back": true,
+    "control": "water"
+  }
+]

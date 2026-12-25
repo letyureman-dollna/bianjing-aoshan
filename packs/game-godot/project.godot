@@ -1,0 +1,15 @@
+config_version=5
+
+[application]
+config/name="汴京鳌山 · 组件检验"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+run/main_scene="res://inspect.tscn"
+
+[display]
+window/size/viewport_width=1200
+window/size/viewport_height=800
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.06, 0.095, 0.11, 1)

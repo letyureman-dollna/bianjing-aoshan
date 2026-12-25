@@ -1,0 +1,42 @@
+﻿对象编号,主题,用途,取用件,相对路径,取用说明,关联史料编号,关联图层,适用状态
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,概念评审页,01-文旅点位比选/取图与套用.html,替换实际点位和属地依据，打印为内部讨论页,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,点位初筛,01-文旅点位比选/点位比选.html,输入净空，对照保留整景与主景的差异,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,正面透明图,01-文旅点位比选/透明拆件/S02-主景正投影.png,用于总构图,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,斜向透明图,01-文旅点位比选/透明拆件/S02-主景侧观.png,用于斜向概念草图,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,白模,01-文旅点位比选/Aoshan-White.glb,导入当前模型，按需显隐分组,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,分组尺寸,01-文旅点位比选/分组与包络尺寸.csv,回查范围,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,平面 DXF,01-文旅点位比选/平面.dxf,叠场地底图,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,正立面 DXF,01-文旅点位比选/正立面.dxf,比视线和高度,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-stage,三门与灯山,一处广场，能保留多少前场？,侧立面 DXF,01-文旅点位比选/侧立面.dxf,看前后层次,S01 / S02 / S03 / D01,A03_GATES / A09_STREET / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,左龙,01-文旅点位比选/透明拆件/S04-L-左龙.png,图稿拼合，独立透明底,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,右龙,01-文旅点位比选/透明拆件/S04-R-右龙.png,图稿拼合，独立透明底,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,双龙独立工程,05-双龙单件/Aoshan-Dragons.blend,高精度 Blender 文件，可单独追加任意一条龙,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,左龙白模,05-双龙单件/Dragon-L-White.glb,轻量占位与尺度比较,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,右龙白模,05-双龙单件/Dragon-R-White.glb,轻量占位与尺度比较,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,拆件说明,05-双龙单件/先看这里.md,材质、坐标、集合与史料的使用说明,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,立面分层,01-文旅点位比选/正立面.svg,开关 A04 和 A05，比较遮挡,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,去龙底稿,03-院校复原课题/门楼起稿-正立面.svg,两案起稿,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,门楼白模,03-院校复原课题/Gates-Study.glb,只含门楼与山体,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,两案评图,03-院校复原课题/双龙评图-A3.pdf,一页 A3 任务书与量规,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-dragons,门上草龙,需要重新画一条龙，还是改灯的位置？,证据记录,03-院校复原课题/取舍记录-空表.csv,交图附表,S04 / D02 / S03 / D01,A04_DRAGON_L / A05_DRAGON_R / A03_GATES,本地评估，公开与商用待确认
+bj-aoshan-puppets,长竿纸人,远观时，风里动的是什么？,悬挂纸人,01-文旅点位比选/透明拆件/S05-纸人.png,独立插图，与长竿的关系由场景另定,S05,A06_PAPER / A09_STREET,本地评估，公开与商用待确认
+bj-aoshan-puppets,长竿纸人,远观时，风里动的是什么？,模型定位,01-文旅点位比选/构件定位.csv,筛选 Mast、Paper 与 SleeveWind,S05,A06_PAPER / A09_STREET,本地评估，公开与商用待确认
+bj-aoshan-puppets,长竿纸人,远观时，风里动的是什么？,立面分层,01-文旅点位比选/正立面.svg,显示 A06 观察高处悬点,S05,A06_PAPER / A09_STREET,本地评估，公开与商用待确认
+bj-aoshan-jets,指间飞泉,观众站在山前能看到哪些证据？,文殊与青狮,01-文旅点位比选/透明拆件/S06-L-文殊青狮.png,单件无水流,S06 / S07,A07_LION / A08_ELEPHANT / A02_HOIST,本地评估，公开与商用待确认
+bj-aoshan-jets,指间飞泉,观众站在山前能看到哪些证据？,普贤与白象,01-文旅点位比选/透明拆件/S06-R-普贤白象.png,单件无水流,S06 / S07,A07_LION / A08_ELEPHANT / A02_HOIST,本地评估，公开与商用待确认
+bj-aoshan-jets,指间飞泉,观众站在山前能看到哪些证据？,出水特写,00-史料与使用范围/图版/S06-文殊与普贤.webp,水流三维推演,S06 / S07,A07_LION / A08_ELEPHANT / A02_HOIST,本地评估，公开与商用待确认
+bj-aoshan-jets,指间飞泉,观众站在山前能看到哪些证据？,展签示例,00-史料与使用范围/展签与审稿示例.md,对照原句,S06 / S07,A07_LION / A08_ELEPHANT / A02_HOIST,本地评估，公开与商用待确认
+bj-aoshan-jets,指间飞泉,观众站在山前能看到哪些证据？,小组共看,02-研学带班/带班材料.html#group,无屏时印第 2 页,S06 / S07,A07_LION / A08_ELEPHANT / A02_HOIST,本地评估，公开与商用待确认
+bj-aoshan-hoist,辘轳与木柜,如何让提水和放水分开进行？,提水架,01-文旅点位比选/透明拆件/S07-山后提水架.png,透明插图,S07 / I01 / S06,A02_HOIST / A07_LION / A08_ELEPHANT,本地评估，公开与商用待确认
+bj-aoshan-hoist,辘轳与木柜,如何让提水和放水分开进行？,标注图,02-研学带班/山后提水架-可编辑标注.svg,按图层修改文字与引线,S07 / I01 / S06,A02_HOIST / A07_LION / A08_ELEPHANT,本地评估，公开与商用待确认
+bj-aoshan-hoist,辘轳与木柜,如何让提水和放水分开进行？,机关教具,02-研学带班/山后提水-离线教具.html,演示山后提水、翻桶与入柜,S07 / I01 / S06,A02_HOIST / A07_LION / A08_ELEPHANT,本地评估，公开与商用待确认
+bj-aoshan-hoist,辘轳与木柜,如何让提水和放水分开进行？,研学单,02-研学带班/带班材料-A4.pdf,打印 3 页带班材料,S07 / I01 / S06,A02_HOIST / A07_LION / A08_ELEPHANT,本地评估，公开与商用待确认
+bj-aoshan-hoist,辘轳与木柜,如何让提水和放水分开进行？,动作模型,04-游戏场景组件/aoshan/Aoshan-Hoist-Lite.glb,在自己的场景中使用独立动画,S07 / I01 / S06,A02_HOIST / A07_LION / A08_ELEPHANT,本地评估，公开与商用待确认
+bj-aoshan-hoist,辘轳与木柜,如何让提水和放水分开进行？,Godot 项目,04-游戏场景组件/project.godot,导入整个游戏目录，运行陈列场景,S07 / I01 / S06,A02_HOIST / A07_LION / A08_ELEPHANT,本地评估，公开与商用待确认
+bj-aoshan-hoist,辘轳与木柜,如何让提水和放水分开进行？,接入说明,04-游戏场景组件/README.md,接收出水、入柜、周期结束信号,S07 / I01 / S06,A02_HOIST / A07_LION / A08_ELEPHANT,本地评估，公开与商用待确认
+bj-aoshan-lamps,灯体与收灯记载,如何为另一条街取一件灯具？,悬灯 A,04-游戏场景组件/aoshan/Lantern_A.glb,顶端为挂点,S02 / S08,A03_GATES / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-lamps,灯体与收灯记载,如何为另一条街取一件灯具？,悬灯 B,04-游戏场景组件/aoshan/Lantern_B.glb,顶端为挂点,S02 / S08,A03_GATES / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-lamps,灯体与收灯记载,如何为另一条街取一件灯具？,悬灯 C,04-游戏场景组件/aoshan/Lantern_C.glb,顶端为挂点,S02 / S08,A03_GATES / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-lamps,灯体与收灯记载,如何为另一条街取一件灯具？,座灯,04-游戏场景组件/aoshan/Lantern_Stand.glb,底面为基准,S02 / S08,A03_GATES / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-lamps,灯体与收灯记载,如何为另一条街取一件灯具？,材质与模型尺寸,04-游戏场景组件/asset-index.json,灯具形制来自现代创作，收灯机制没有复原,S02 / S08,A03_GATES / A10_LAMP,本地评估，公开与商用待确认
+bj-aoshan-lamps,灯体与收灯记载,如何为另一条街取一件灯具？,离场展签,00-史料与使用范围/展签与审稿示例.md,三鼓、灯球、鞭声与后续去向,S02 / S08,A03_GATES / A10_LAMP,本地评估，公开与商用待确认

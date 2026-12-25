@@ -1,0 +1,232 @@
+[
+  {
+    "id": "S01",
+    "topic": "冬至后搭棚",
+    "basis": "载述",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "正月十五日元宵，大內前自歲前冬至後，開封府絞縛山棚，立木正對宣德樓，遊人已集御街兩廊下。",
+    "claim": "开封府从冬至后着手搭棚。山棚正对宣德楼，游人聚在御街两廊。",
+    "limit": "未给出本模型的坐标、占地、观众容量或临时结构做法。御街围界仅作位置提示。",
+    "use": "前期故事线与入口视向",
+    "nodes": [
+      "Gates",
+      "Fence_L",
+      "Fence_R"
+    ],
+    "layers": [
+      "A03_GATES",
+      "A09_STREET"
+    ],
+    "cue": "",
+    "image": "图版/S01-冬至后搭棚.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "S02",
+    "topic": "正月初七上彩",
+    "basis": "载述",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "至正月七日，人使朝辭出門，燈山上彩，金碧相射，錦繡交輝。面北悉以彩結",
+    "claim": "初七记有灯山上彩。迎向宫门的北面以彩结装饰。",
+    "limit": "颜色数值、灯型、亮度、灯位及点亮顺序皆由设计确定。",
+    "use": "区分白天装饰与夜间灯光",
+    "nodes": [
+      "Gates",
+      "Lamp_000"
+    ],
+    "layers": [
+      "A03_GATES",
+      "A10_LAMP"
+    ],
+    "cue": "",
+    "image": "图版/S02-正月初七上彩.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "S03",
+    "topic": "三门与大牌",
+    "basis": "对读",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "橫列三門，各有彩結金書大牌，中曰『都門道』，左右曰『左右禁衛之門』，上有大牌曰『宣和與民同樂』。",
+    "claim": "横列三门，上方大牌六字。",
+    "limit": "模型字形、牌匾大小和门楼比例属设计。白模只定位门楼，文字以彩色图为准。",
+    "use": "做立面标注，和 D01 对照",
+    "nodes": [
+      "Gates"
+    ],
+    "layers": [
+      "A03_GATES"
+    ],
+    "cue": "",
+    "image": "图版/S03-三门与大牌.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "S04",
+    "topic": "门上草龙",
+    "basis": "对读",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "又於左右門上，各以草把縛成戲龍之狀，用青幕遮籠，草上密置燈燭數萬盞，望之蜿蜒如雙龍飛走。",
+    "claim": "左右门上缚草成龙，罩青幕、密布灯烛。远望如在飞走。",
+    "limit": "“如”描述远望感受。固定框架、龙鳞、造型和光点密度属设计，未证明龙身能机械行走。",
+    "use": "远景轮廓与灯光分布，和 D02 对照",
+    "nodes": [
+      "Dragon_L",
+      "Dragon_R",
+      "DragonFrame_L",
+      "DragonFrame_R"
+    ],
+    "layers": [
+      "A04_DRAGON_L",
+      "A05_DRAGON_R"
+    ],
+    "cue": "",
+    "image": "图版/S04-门上草龙.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "S05",
+    "topic": "长竿纸人",
+    "basis": "载述",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "自燈山至宣德門樓橫大街，約百餘丈，用棘圍繞，謂之『棘盆』，內設兩長竿高數十丈，以繪彩結束，紙糊百戲人物，懸於竿上，風動宛若飛仙。",
+    "claim": "棘盆是围出的区域。两根长竿上悬纸人，风吹而动。",
+    "limit": "模型竿高、纸人数、衣带、侧撑及悬点均为推演。原文不能充当现代吊挂的依据。",
+    "use": "分辨前场、制高点与风动细节",
+    "nodes": [
+      "Mast_L",
+      "Mast_R",
+      "Paper_0",
+      "Fence_L",
+      "Fence_R"
+    ],
+    "layers": [
+      "A06_PAPER",
+      "A09_STREET"
+    ],
+    "cue": "",
+    "image": "图版/S05-长竿纸人.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "S06",
+    "topic": "文殊与普贤",
+    "basis": "载述",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "彩山左右，以彩結文殊、普賢，跨獅子白象，各於手指出水五道，其手搖動。",
+    "claim": "文殊和普贤分列两侧，跨狮、象，手动，各出水五道。",
+    "limit": "每指一个喷口、服饰、面容、分水路径、两池以及左右次序均有推演。原文没有称为五色水。",
+    "use": "展签、手部特写与课堂观察",
+    "nodes": [
+      "Manjusri",
+      "Samantabhadra",
+      "Palm_L",
+      "Palm_R"
+    ],
+    "layers": [
+      "A07_LION",
+      "A08_ELEPHANT"
+    ],
+    "cue": "",
+    "image": "图版/S06-文殊与普贤.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "S07",
+    "topic": "绞水与蓄水",
+    "basis": "载述",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "用轆轤絞水上燈山尖高處，用木櫃貯之，逐時放下，如瀑布狀。",
+    "claim": "辘轳把水提到灯山高处，木柜蓄水，再按时放下。",
+    "limit": "绞水位置与放水间隔没有工程参数。不能由此断定发明先后或全自动运行。",
+    "use": "叙述功能顺序，定位水柜",
+    "nodes": [
+      "Windlass",
+      "CisternWater"
+    ],
+    "layers": [
+      "A02_HOIST"
+    ],
+    "cue": "4.30 秒观察提水，7.54 秒观察入柜",
+    "image": "图版/S07-绞水与蓄水.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "I01",
+    "topic": "水如何入柜",
+    "basis": "推演",
+    "source": "孟元老《东京梦华录》卷六〈元宵〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "用轆轤絞水上燈山尖高處，用木櫃貯之，逐時放下，如瀑布狀。",
+    "claim": "记载留下绞水、贮水、放水三个动作。近景给出一种衔接方案。",
+    "limit": "悬桶、耳轴、拨叉、导槽、余水和 16 秒循环均为模型假设。与 S07 为同一段话。",
+    "use": "演示翻桶，供学生另提方案",
+    "nodes": [
+      "Bucket",
+      "BucketFork",
+      "Bail",
+      "CisternWater"
+    ],
+    "layers": [
+      "A02_HOIST"
+    ],
+    "cue": "6.55 秒观察倾转。6.186 秒为水效起点，7.317 秒为水效入柜点",
+    "image": "图版/I01-水如何入柜.webp",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "S08",
+    "topic": "十六夜收灯",
+    "basis": "载述",
+    "source": "孟元老《东京梦华录》卷六〈十六日〉",
+    "url": "https://zh.wikisource.org/zh-hant/東京夢華錄/卷六",
+    "quote": "至三鼓，樓上以小紅紗燈球緣索而至半空，都人皆知車駕還內矣。須臾聞樓外擊鞭之聲，則山樓上下，燈燭數十萬盞，一時滅矣。於是貴家車馬，自內前鱗切，悉南去遊相國寺。",
+    "claim": "十六夜，见灯球、闻鞭声，宫前山楼灯灭。其后有人去相国寺。",
+    "limit": "不代表全城同时熄灯。无从确定具体传动。此条供设计讨论，本包未复建收灯装置。",
+    "use": "照明叙事与出场顺序",
+    "nodes": [],
+    "layers": [],
+    "cue": "",
+    "image": "",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "D01",
+    "topic": "八字题额",
+    "basis": "对读",
+    "source": "《大宋宣和遗事》元集",
+    "url": "https://zh.wikisource.org/zh-hant/大宋宣和遺事",
+    "quote": "宣和綵山，與民同樂。",
+    "claim": "讲史文本另记八字题额。",
+    "limit": "与 S03 分列。不要将两种说法合为一块匾额。",
+    "use": "院校替案的题字",
+    "nodes": [],
+    "layers": [],
+    "cue": "",
+    "image": "",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  },
+  {
+    "id": "D02",
+    "topic": "缠柱金龙",
+    "basis": "对读",
+    "source": "《大宋宣和遗事》元集",
+    "url": "https://zh.wikisource.org/zh-hant/大宋宣和遺事",
+    "quote": "兩下用金龍纏柱，每一個龍口裡，點一盞燈，謂之「雙龍銜照」。",
+    "claim": "讲史文本写金龙缠柱，龙口各有一灯。",
+    "limit": "与 S04 的布灯位置有别。未排除其他光源，文本差异也无法单独证明两套装置同夜并存。此案未制模。",
+    "use": "院校替案的支撑关系与光源",
+    "nodes": [],
+    "layers": [],
+    "cue": "",
+    "image": "",
+    "status": "原创模型与现代图文采用 CC BY 4.0（letyureman-dollna）；古籍录文按所据版本另核。"
+  }
+]

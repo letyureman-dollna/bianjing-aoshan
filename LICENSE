@@ -1,0 +1,41 @@
+Dual License for Bianjing Aoshan (汴京鳌山 · 上元灯录)
+Copyright (c) 2026 letyureman-dollna
+
+This repository distributes software code and original cultural / 3D / textual
+assets under two standard open licenses so that developers, studios, museums,
+educators, and researchers can freely reuse, adapt, and build commercial or
+non-commercial works while preserving attribution.
+
+1. SOURCE CODE — MIT License
+   Applies to original source code in:
+   - `src/` (Three.js interactive viewer, shaders, audio synthesis, UI)
+   - `tools/` (Blender Python procedural generators, C++ AO baker, irradiance
+     field baker, packaging, validation, and build scripts)
+   - `packs/game-godot/*.gd`, `packs/game-godot/aoshan/*.gd`
+   - `index.html`, `package.json`
+   Full text: LICENSE-CODE-MIT.txt
+
+2. ORIGINAL 3D, VISUAL, CAD & TEXTUAL ASSETS — Creative Commons Attribution 4.0
+   International (CC BY 4.0)
+   Applies to original models, renders, drawings, and modern prose authored for
+   this project, including:
+   - 3D meshes and animations (`delivery/模型/*.glb`, `packs/**/*.glb`, and
+     project-authored `.blend` releases)
+   - Rendered plates, transparent cutouts, animations, and video releases
+     (`media/`, `packs/cutouts-preview/`, `delivery/附录/图版预览/`, release MP4)
+   - Orthographic CAD and vector drawings (`packs/cad-drawings/*.dxf`, `*.svg`)
+   - Modern Chinese / English chronicle prose, research commentary, and guides
+     (`content/story/`, `content/research/*.md`, `content/guide/`, `README*.md`)
+   Summary & attribution format: LICENSE-ASSETS-CC-BY-4.0.txt
+   Canonical license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+3. THIRD-PARTY COMPONENTS & HISTORICAL EXCERPTS
+   Third-party libraries, fonts, CC0 textures/models (Poly Haven), NASA lunar
+   imagery, and quoted excerpts from classical Chinese texts remain subject to
+   their respective terms and scholarly provenance boundaries. See RIGHTS.md
+   and `delivery/licenses/` for item-by-item details.
+
+4. RECOMMENDED ATTRIBUTION
+   "Bianjing Aoshan (汴京鳌山), by letyureman-dollna, licensed under CC BY 4.0
+   (https://github.com/letyureman-dollna/bianjing-aoshan). Structural and
+   dimensional details include modern 3D reconstruction."

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070f19">
+<meta name="description" content="从冬至立木到三鼓熄灯，循孟元老《东京梦华录》重游汴京上元灯山，看草把双龙、长竿百戏与辘轳水戏。">
+<title>上元灯录 · 汴京鳌山</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./src/viewer.css">
+</head>
+<body class="loading atGate">
+<canvas id="view" inert tabindex="0" aria-label="汴京鳌山三维场景，拖动旋转，滚轮缩放，方向键切换机位"></canvas>
+<main id="ui" inert></main>
+<button id="reveal" tabindex="-1" type="button" aria-label="显示界面"></button>
+<dialog id="archive" aria-label="灯山史料"></dialog>
+<div id="message" hidden role="status"></div>
+<div id="status" role="status" aria-live="polite"></div>
+<section id="opening" aria-labelledby="workTitle">
+  <div class="frontArt" aria-hidden="true"></div>
+  <div class="frontSheet">
+    <div class="frontTop">
+      <div class="frontMark">上元灯录</div>
+      <button id="readNotes" type="button" aria-haspopup="dialog">上元纪事</button>
+    </div>
+    <div class="frontStory">
+      <div class="frontDate">北宋　宣和年间</div>
+      <div class="frontTitle"><h1 id="workTitle">汴京鳌山</h1><span aria-hidden="true">上元</span></div>
+      <div class="preface">
+        <p>为迎正月十五的上元灯会，开封府从冬至后便在宣德楼前立木搭山。到了灯夜，双龙通身是灯，菩萨指间流水如瀑。</p>
+        <p>正月十六，三鼓。一盏小红纱灯球从楼上沿索滑到半空。片刻，楼外鞭响。“山楼上下，灯烛数十万盏，一时灭矣。”</p>
+      </div>
+      <div class="frontActions">
+        <button type="button" id="enterFree" class="vermilion"><span>入街观灯</span></button>
+        <button type="button" id="enterWater" class="gilt" aria-label="循水寻源" title="亲手操纵提水机关"><span>循水寻源</span></button>
+      </div>
+      <noscript>请启用 JavaScript 以阅读纪事和进入三维现场。</noscript>
+    </div>
+    <nav class="almanac" aria-label="张灯时节，点选阅读上元纪事">
+      <button type="button" data-note="winter"><span>冬至后</span>立木</button>
+      <button type="button" data-note="colour"><span>正月初七</span>上彩</button>
+      <button type="button" data-note="gates"><span>正月十五</span>观灯</button>
+    </nav>
+    <p class="frontSource">孟元老《东京梦华录》卷六〈元宵〉〈十六日〉</p>
+  </div>
+</section>
+<dialog id="notebook" aria-label="汴京上元纪事"></dialog>
+<section id="journey" hidden aria-label="循水寻源"></section>
+<script type="module" src="./src/entry.js"></script>
+<script type="module" src="./src/main.js"></script>
+</body></html>

@@ -1,0 +1,495 @@
+{
+  "sha256": "536c5a33ad92655df895a847a17edec281f4d9fa95df86283c724f10e050832c",
+  "method": "同机离屏按 1280 × 720 窗口、3 个机位和 3 档画质冻结时钟，预热 18 帧后回读 33 帧。shift 为投影取样位置的横纵范围，单位为绘图缓冲像素。mean 与 max 按相邻帧各通道绝对差加权，above8pct 为加权差大于 8 的像素百分比。正常播放另在浏览器中测量。",
+  "before": {
+    "sha256": "ae367cc65ec53552d5fb790621e073e6e4721e4b99ad806656249c447e4af2aa",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "samples": [
+      {
+        "mode": "auto",
+        "view": 0,
+        "w": 1676,
+        "h": 943,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0.820156,
+          0.770926
+        ],
+        "mean": 4.786768,
+        "above8pct": 15.108375,
+        "max": 240.199
+      },
+      {
+        "mode": "auto",
+        "view": 1,
+        "w": 1676,
+        "h": 943,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0.820156,
+          0.770926
+        ],
+        "mean": 4.971922,
+        "above8pct": 15.963669,
+        "max": 219.384
+      },
+      {
+        "mode": "auto",
+        "view": 3,
+        "w": 1676,
+        "h": 943,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0.820156,
+          0.770926
+        ],
+        "mean": 4.579702,
+        "above8pct": 16.153653,
+        "max": 200.7802
+      },
+      {
+        "mode": "fine",
+        "view": 0,
+        "w": 1932,
+        "h": 1087,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0.820156,
+          0.770926
+        ],
+        "mean": 4.499411,
+        "above8pct": 14.275024,
+        "max": 244.1416
+      },
+      {
+        "mode": "fine",
+        "view": 1,
+        "w": 1932,
+        "h": 1087,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0.820156,
+          0.770926
+        ],
+        "mean": 4.661548,
+        "above8pct": 14.894552,
+        "max": 215.7094
+      },
+      {
+        "mode": "fine",
+        "view": 3,
+        "w": 1932,
+        "h": 1087,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0.820156,
+          0.770926
+        ],
+        "mean": 4.179437,
+        "above8pct": 14.806771,
+        "max": 200.8454
+      },
+      {
+        "mode": "fast",
+        "view": 0,
+        "w": 1062,
+        "h": 597,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fast",
+        "view": 1,
+        "w": 1062,
+        "h": 597,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fast",
+        "view": 3,
+        "w": 1062,
+        "h": 597,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      }
+    ]
+  },
+  "after": {
+    "sha256": "536c5a33ad92655df895a847a17edec281f4d9fa95df86283c724f10e050832c",
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
+    "samples": [
+      {
+        "mode": "auto",
+        "view": 0,
+        "w": 1676,
+        "h": 943,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "auto",
+        "view": 1,
+        "w": 1676,
+        "h": 943,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "auto",
+        "view": 3,
+        "w": 1676,
+        "h": 943,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fine",
+        "view": 0,
+        "w": 1932,
+        "h": 1087,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fine",
+        "view": 1,
+        "w": 1932,
+        "h": 1087,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fine",
+        "view": 3,
+        "w": 1932,
+        "h": 1087,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fast",
+        "view": 0,
+        "w": 1062,
+        "h": 597,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fast",
+        "view": 1,
+        "w": 1062,
+        "h": 597,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      },
+      {
+        "mode": "fast",
+        "view": 3,
+        "w": 1062,
+        "h": 597,
+        "frames": 33,
+        "pose": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "above8pct": 0,
+        "max": 0
+      }
+    ]
+  },
+  "playback": {
+    "offline": {
+      "view": 0,
+      "mode": "auto",
+      "frames": 33,
+      "distinct": {
+        "pose": 1,
+        "project": 1,
+        "view": 1,
+        "logo": 1,
+        "titles": 1,
+        "clock": 33,
+        "palm": 33,
+        "width": 1,
+        "now": 33
+      }
+    },
+    "site": {
+      "view": 3,
+      "mode": "auto",
+      "frames": 33,
+      "distinct": {
+        "pose": 1,
+        "project": 1,
+        "view": 1,
+        "logo": 1,
+        "titles": 1,
+        "clock": 33,
+        "palm": 33,
+        "width": 1,
+        "now": 33
+      }
+    }
+  },
+  "regions": {
+    "method": "按区域归一化亮度，用空间梯度最小二乘估计相对首帧的平移。仅作固定物体的局部视觉诊断，数值含光照、火焰和舍入的干扰。单位为画布像素。",
+    "width": 1413,
+    "height": 1084,
+    "viewport": [
+      1079,
+      828
+    ],
+    "frames": 65,
+    "clocks": 65,
+    "projections": 1,
+    "layout": 1,
+    "summary": [
+      {
+        "name": "上层屋脊",
+        "rect": [
+          609,
+          318,
+          193,
+          34
+        ],
+        "spanX": 0.011732286153191104,
+        "spanY": 0.019155286341889146,
+        "lumaRange": 0.7058256324292387,
+        "maxResidual": 0.11744163690124823
+      },
+      {
+        "name": "宣和大牌",
+        "rect": [
+          639,
+          646,
+          132,
+          34
+        ],
+        "spanX": 0.007205944302532229,
+        "spanY": 0.011215473224004579,
+        "lumaRange": 0.3150313279857997,
+        "maxResidual": 0.09450747536168654
+      },
+      {
+        "name": "中央瓦檐",
+        "rect": [
+          639,
+          687,
+          130,
+          41
+        ],
+        "spanX": 0.018425925987599397,
+        "spanY": 0.04363541579616065,
+        "lumaRange": 0.3095323452158496,
+        "maxResidual": 0.1685679811710212
+      },
+      {
+        "name": "都门道",
+        "rect": [
+          651,
+          732,
+          112,
+          28
+        ],
+        "spanX": 0.005927991628301018,
+        "spanY": 0.014617486854606477,
+        "lumaRange": 0.41545848214285996,
+        "maxResidual": 0.08830802671077825
+      },
+      {
+        "name": "左楼窗格",
+        "rect": [
+          44,
+          481,
+          103,
+          56
+        ],
+        "spanX": 0.003679036040172059,
+        "spanY": 0.010837705124572373,
+        "lumaRange": 0.3837106449375298,
+        "maxResidual": 0.054597266227719876
+      },
+      {
+        "name": "右楼窗格",
+        "rect": [
+          1267,
+          480,
+          97,
+          54
+        ],
+        "spanX": 0.006315014864793878,
+        "spanY": 0.019124168194669548,
+        "lumaRange": 0.3210277586866255,
+        "maxResidual": 0.07496236854842696
+      }
+    ],
+    "hash": "536c5a33ad92655df895a847a17edec281f4d9fa95df86283c724f10e050832c",
+    "maxEstimatedRange": 0.04363541579616065
+  },
+  "entry": [
+    {
+      "width": 1440,
+      "height": 900,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 1023,
+      "height": 768,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 1079,
+      "height": 828,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 946,
+      "height": 696,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 820,
+      "height": 1180,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 390,
+      "height": 843,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 375,
+      "height": 666,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 843,
+      "height": 390,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 660,
+      "height": 511,
+      "overflowY": 0,
+      "actionsInView": true
+    },
+    {
+      "width": 412,
+      "height": 315,
+      "overflowY": 0,
+      "actionsInView": true
+    }
+  ]
+}
