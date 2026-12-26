@@ -9,6 +9,8 @@
 
 **[English README](README.md)** · **[在线预览与 3D 构件查看器](https://letyureman-dollna.github.io/bianjing-aoshan/)** · **[读《汴京上元纪事》全文](content/story/汴京上元纪事.md)** · **[查 18 则史料考据](content/research/汴京鳌山考据.md)** · **[权利与出处](RIGHTS.md)**
 
+**[下载后使用指南](content/guide/下载后使用指南.md)**　按游戏开发、毕业设计、文化研究、研学策划、文旅展陈或影视动画查看用法。
+
 ![汴京鳌山实时三维预览：御街全景、文殊十指飞泉、山后辘轳翻桶入柜与草把双龙](media/aoshan-preview.gif)
 
 ---

@@ -7,6 +7,8 @@
 
 **[中文完整版文档 (README.zh-CN.md)](README.zh-CN.md)** · **[Online Interactive Site & 3D Viewer](https://letyureman-dollna.github.io/bianjing-aoshan/)** · **[Chronicle in Chinese](content/story/汴京上元纪事.md)** · **[Full Research Notes](content/research/汴京鳌山考据.md)** · **[Rights & Provenance](RIGHTS.md)**
 
+**[Using the assets](content/guide/post-download-guide.en.md)** — Practical examples for game development, graduation projects, historical research, field trips, exhibitions, and film.
+
 ![Bianjing Aoshan real-time WebGL preview: panorama, hydraulic water streams from Manjushri's fingers, rear wooden windlass tipping water into the reservoir, and twin straw dragons](media/aoshan-preview.gif)
 
 ---
